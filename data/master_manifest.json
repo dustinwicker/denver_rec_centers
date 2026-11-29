@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27T21:53:10.855748Z",
+  "generated": "2026-11-29T21:13:35.584264Z",
   "weeks": [
     {
       "file": "manifest_2025_11_30_to_2025_12_06.json",
@@ -1416,7 +1416,15 @@
       "display_range": "November 27 - December 03, 2026",
       "day_count": 7,
       "event_count": 402
+    },
+    {
+      "file": "manifest_2026_11_29_to_2026_12_05.json",
+      "week_start": "2026-11-29",
+      "week_end": "2026-12-05",
+      "display_range": "November 29 - December 05, 2026",
+      "day_count": 7,
+      "event_count": 406
     }
   ],
-  "current_week": "manifest_2026_11_27_to_2026_12_03.json"
+  "current_week": "manifest_2026_11_29_to_2026_12_05.json"
 }
