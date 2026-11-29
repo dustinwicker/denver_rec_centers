@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="favicon-180.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png" />
-  <link rel="stylesheet" href="src/style.css?v=43" />
+  <link rel="stylesheet" href="src/style.css?v=44" />
 </head>
 <body>
   <header class="topbar">
@@ -61,21 +61,23 @@
         <label>Filter by Gym:</label>
         <div class="dropdown-container">
           <button type="button" class="dropdown-toggle" id="gym-dropdown-toggle">Select Gyms <span class="dropdown-count" id="gym-count"></span></button>
+          <button id="reset-gym-filter" type="button" class="filter-clear" hidden aria-label="Clear gym filter">&times;</button>
           <div class="dropdown-menu" id="gym-dropdown-menu"></div>
         </div>
-        <button id="reset-gym-filter" type="button">Reset</button>
       </div>
       <div class="filter-group">
         <label>Filter by Class:</label>
         <div class="dropdown-container">
           <button type="button" class="dropdown-toggle" id="class-dropdown-toggle">Select Classes <span class="dropdown-count" id="class-count"></span></button>
+          <button id="reset-class-filter" type="button" class="filter-clear" hidden aria-label="Clear class filter">&times;</button>
           <div class="dropdown-menu" id="class-dropdown-menu"></div>
         </div>
-        <button id="reset-class-filter" type="button">Reset</button>
       </div>
       <div class="filter-group search-group">
-        <input id="search-text" placeholder="Search..." autocomplete="off" aria-label="Search filter" />
-        <button id="reset-search" type="button">Clear</button>
+        <div class="search-field">
+          <input id="search-text" placeholder="Search..." autocomplete="off" aria-label="Search filter" />
+          <button id="reset-search" type="button" class="filter-clear" hidden aria-label="Clear search">&times;</button>
+        </div>
         <label class="hide-cancelled-label">
           <input type="checkbox" id="hide-cancelled" checked />
           Hide cancelled classes
@@ -111,6 +113,6 @@
   </footer>
 
   <script src="src/geolocation.js?v=3"></script>
-  <script src="src/script.js?v=56" defer></script>
+  <script src="src/script.js?v=57" defer></script>
 </body>
 </html>

@@ -997,14 +997,55 @@
     return `${year}${month}${day}T${String(hours).padStart(2, '0')}${String(mins).padStart(2, '0')}00`;
   }
   
-  // Show event details modal
+  // GroupEx location ids. The public schedule only filters when the link includes l=.
+  const GROUPEX_LOCATIONS = {
+    '5090 Broadway': '5762',
+    'Ashland': '5744',
+    'Athmar': '5745',
+    'Aztlan': '5746',
+    'Barnum': '5747',
+    'Broadway': '5762',
+    'Carla Madison': '5743',
+    'Central Park': '5205',
+    'College View': '5748',
+    'Cook Park': '5208',
+    'Eisenhower': '5203',
+    'Glenarm': '5749',
+    'Green Valley Ranch': '5750',
+    'Harvard Gulch': '5211',
+    'Harvey Park': '5212',
+    'Hiawatha Davis Jr.': '5679',
+    'Highland': '5687',
+    'Johnson': '5751',
+    'La Alma': '5752',
+    'La Familia': '5753',
+    'Martin Luther King Jr.': '5754',
+    'Montbello': '5213',
+    'Montclair': '5755',
+    'Platt Park': '5201',
+    'Ruby Hill Park': '5215',
+    'Rude': '5756',
+    'Scheitler': '5757',
+    'Southwest': '5758',
+    'St. Charles': '5218',
+    'Swansea': '5759',
+    'Twentieth Street': '5760',
+    'Washington Park': '5217'
+  };
+
+  function groupExUrl(gymName) {
+    const id = GROUPEX_LOCATIONS[gymName];
+    const base = 'https://groupexpro.com/schedule/522/?view=new';
+    return id ? `${base}&l=${id}` : base;
+  }
+
   // Show confirmation modal before navigating to external sign-up page
   function showExternalLinkModal(className, gymName, isWaitlist) {
     // Remove existing modal if any
     const existingModal = qs('.event-modal-overlay');
     if (existingModal) existingModal.remove();
     
-    const signUpLink = `https://groupexpro.com/schedule/522/?view=new`;
+    const signUpLink = groupExUrl(gymName);
     const actionVerb = isWaitlist ? 'join the waitlist for' : 'sign up for';
     const buttonLabel = isWaitlist ? '✓ Continue to Join Waitlist' : '✓ Continue to Sign Up';
     
@@ -1073,7 +1114,7 @@
     const calLink = createGoogleCalendarLink(item, gymName);
     const signUpLink = item.isPool && item.scheduleUrl
       ? item.scheduleUrl
-      : `https://groupexpro.com/schedule/522/?view=new`;
+      : groupExUrl(gymName);
     const externalLabel = item.isPool ? 'View pool schedule' : 'See More on GroupExPro';
     
     const description = getClassDescription(item.className);
@@ -1368,7 +1409,14 @@
     // Setup class dropdown (no limit)
     setupDropdown('class', allClasses, Infinity);
 
-    searchInput.addEventListener('input', applyFilters);
+    const syncSearchClear = () => {
+      resetSearchBtn.hidden = searchInput.value.trim() === '';
+    };
+    searchInput.addEventListener('input', () => {
+      syncSearchClear();
+      applyFilters();
+    });
+    syncSearchClear();
     
     // Hide cancelled checkbox
     hideCancelledCheckbox.addEventListener('change', () => {
@@ -1421,6 +1469,7 @@
     
     resetSearchBtn.addEventListener('click', () => {
       searchInput.value = '';
+      resetSearchBtn.hidden = true;
       applyFilters();
     });
 
@@ -1541,8 +1590,10 @@
       menu.appendChild(div);
     });
     
-    // Update count badge
+    // Update count badge and the inline clear button
     countEl.textContent = selected.length > 0 ? selected.length : '';
+    const clearBtn = qs(`#reset-${type}-filter`);
+    if (clearBtn) clearBtn.hidden = selected.length === 0;
   }
 
   function applyFilters() {
