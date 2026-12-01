@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GroupEx schedule</title>
+</head>
+<body>
+<script>
+(function () {
+  var params = new URLSearchParams(location.search);
+  var id = params.get('l') || '';
+  var date = params.get('date') || '';
+  if (!/^\d+$/.test(id)) id = '';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) date = '';
+  window.__gxpDate = date;
+  window.stop = '';
+  window.acct = '522';
+  window.loc = id;
+  window.cat = '';
+  window.std = '';
+  window.stylesheet = '';
+  window.hideLastnames = true;
+  document.write('<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"><\/script>');
+  document.write('<script>var jQuery = jQuery.noConflict(true);<\/script>');
+  document.write('<script src="https://groupexpro.com/schedule/embed/schedule_embed_new_responsive.js.php?v=1&a=522&location=' + encodeURIComponent(id) + '&stop="><\/script>');
+})();
+</script>
+<script src="src/groupex-day.js?v=1"></script>
+</body>
+</html>
