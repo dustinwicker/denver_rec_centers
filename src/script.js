@@ -731,7 +731,7 @@
         signUpBtn.title = item.joinWaitlist ? 'Join Waitlist' : 'Sign Up / Reserve';
         signUpBtn.addEventListener('click', (e) => {
           e.stopPropagation();
-          showExternalLinkModal(item.className, gymName, item.joinWaitlist);
+          showExternalLinkModal(item.className, gymName, item.joinWaitlist, currentScheduleDate());
         });
         actions.appendChild(signUpBtn);
       }
@@ -1033,19 +1033,39 @@
     'Washington Park': '5217'
   };
 
-  function groupExUrl(gymName) {
+  function currentScheduleDate() {
+    return weekManifest?.days?.[currentDayIndex]?.date || '';
+  }
+
+  function formatWeekdayLong(iso) {
+    if (!iso) return '';
+    const [year, month, day] = iso.split('-').map(Number);
+    return new Date(Date.UTC(year, month - 1, day)).toLocaleDateString('en-US', {
+      timeZone: 'UTC',
+      weekday: 'long',
+      month: 'long',
+      day: 'numeric',
+      year: 'numeric'
+    });
+  }
+
+  function groupExUrl(gymName, dateStr) {
     const id = GROUPEX_LOCATIONS[gymName];
-    const base = 'https://groupexpro.com/schedule/522/?view=new';
-    return id ? `${base}&l=${id}` : base;
+    const params = new URLSearchParams();
+    if (id) params.set('l', id);
+    if (dateStr) params.set('date', dateStr);
+    const query = params.toString();
+    return query ? `groupex.html?${query}` : 'groupex.html';
   }
 
   // Show confirmation modal before navigating to external sign-up page
-  function showExternalLinkModal(className, gymName, isWaitlist) {
+  function showExternalLinkModal(className, gymName, isWaitlist, dateStr) {
     // Remove existing modal if any
     const existingModal = qs('.event-modal-overlay');
     if (existingModal) existingModal.remove();
     
-    const signUpLink = groupExUrl(gymName);
+    const signUpLink = groupExUrl(gymName, dateStr);
+    const when = formatWeekdayLong(dateStr);
     const actionVerb = isWaitlist ? 'join the waitlist for' : 'sign up for';
     const buttonLabel = isWaitlist ? '✓ Continue to Join Waitlist' : '✓ Continue to Sign Up';
     
@@ -1060,10 +1080,10 @@
         <p>You are about to leave the Denver Recreation Center Calendar to ${actionVerb}:</p>
         <div class="external-link-class">
           <strong>${className}</strong>
-          <span>at ${gymName}</span>
+          <span>at ${gymName}${when ? ` on ${when}` : ''}</span>
         </div>
-        <p class="external-link-url">You will be redirected to:</p>
-        <code class="external-link-destination">${signUpLink}</code>
+        <p class="external-link-url">GroupEx will open on:</p>
+        <code class="external-link-destination">${gymName}${when ? ` · ${when}` : ''}</code>
         <p class="external-link-note">This is the official GroupExPro scheduling site for Denver Recreation Centers.</p>
       </div>
       <div class="modal-actions">
@@ -1114,7 +1134,7 @@
     const calLink = createGoogleCalendarLink(item, gymName);
     const signUpLink = item.isPool && item.scheduleUrl
       ? item.scheduleUrl
-      : groupExUrl(gymName);
+      : groupExUrl(gymName, dateStr);
     const externalLabel = item.isPool ? 'View pool schedule' : 'See More on GroupExPro';
     
     const description = getClassDescription(item.className);
@@ -1174,7 +1194,7 @@
     if (signupBtn) {
       signupBtn.addEventListener('click', () => {
         overlay.remove();
-        showExternalLinkModal(item.className, gymName, item.joinWaitlist);
+        showExternalLinkModal(item.className, gymName, item.joinWaitlist, dateStr);
       });
     }
     
