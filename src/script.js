@@ -525,7 +525,7 @@
     
     // Get sort type and limit
     const sortType = distanceSortSel ? distanceSortSel.value : 'biking';
-    const limitValue = gymLimitSel ? gymLimitSel.value : '8';
+    const limitValue = gymLimitSel ? gymLimitSel.value : '5';
     const limit = limitValue === 'all' ? Infinity : parseInt(limitValue, 10);
     
     // Sort gyms by selected distance type
