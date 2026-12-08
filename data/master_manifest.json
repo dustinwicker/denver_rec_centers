@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T03:40:47.374861Z",
+  "generated": "2026-12-08T00:15:01.995195Z",
   "weeks": [
     {
       "file": "manifest_2025_11_30_to_2025_12_06.json",
@@ -1432,7 +1432,40 @@
       "display_range": "November 30 - December 06, 2026",
       "day_count": 7,
       "event_count": 405
+    },
+    {
+      "file": "manifest_2026_12_06_to_2026_12_12.json",
+      "week_start": "2026-12-06",
+      "week_end": "2026-12-12",
+      "display_range": "December 6 - December 12, 2026",
+      "day_count": 7,
+      "event_count": 597
+    },
+    {
+      "file": "manifest_2026_12_13_to_2026_12_19.json",
+      "week_start": "2026-12-13",
+      "week_end": "2026-12-19",
+      "display_range": "December 13 - December 19, 2026",
+      "day_count": 7,
+      "event_count": 589
+    },
+    {
+      "file": "manifest_2026_12_20_to_2026_12_26.json",
+      "week_start": "2026-12-20",
+      "week_end": "2026-12-26",
+      "display_range": "December 20 - December 26, 2026",
+      "day_count": 7,
+      "event_count": 186
+    },
+    {
+      "file": "manifest_2026_12_27_to_2027_01_02.json",
+      "week_start": "2026-12-27",
+      "week_end": "2027-01-02",
+      "display_range": "December 27 - January 2, 2027",
+      "day_count": 7,
+      "event_count": 4
     }
   ],
-  "current_week": "manifest_2026_11_30_to_2026_12_06.json"
+  "current_week": "manifest_2026_12_06_to_2026_12_12.json",
+  "source": "activenet"
 }

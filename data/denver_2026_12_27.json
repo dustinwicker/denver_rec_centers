@@ -1,0 +1,67 @@
+{
+  "day_name": "Sunday",
+  "date": "2026-12-27",
+  "display_date": "Sunday, December 27, 2026",
+  "events": [
+    {
+      "start_time": "11:00am",
+      "end_time": "12:00pm",
+      "class_name": "Vinyasa Yoga",
+      "studio": "Fitness Studio",
+      "instructor": "",
+      "location": "Carla Madison",
+      "category": "FIT",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-vinyasa-yoga-carla-madison/103243",
+      "description": "This practice combines a variety of yoga poses in a dynamic and flowing style to create movement alongside the breath. Speed of the flows can vary while poses can be modified for all levels, from beginners to advanced practitioners."
+    },
+    {
+      "start_time": "8:30am",
+      "end_time": "9:30am",
+      "class_name": "Zumba\u00ae",
+      "studio": "Fitness Studio",
+      "instructor": "",
+      "location": "Carla Madison",
+      "category": "FIT",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-zumba-carla-madison/103288",
+      "description": "Zumba\u00ae combines high energy, captivating music with Latin inspired moves that will leave you asking for more. Zumba\u00ae is a \"feel good\" total workout, mixing low and high intensity moves for an interval style, calorie burning dance fitness party! All levels welcome."
+    },
+    {
+      "start_time": "9:00am",
+      "end_time": "10:00am",
+      "class_name": "Barre",
+      "studio": "Fitness Studio",
+      "instructor": "",
+      "location": "Central Park",
+      "category": "FIT",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-barre-central-park/103164",
+      "description": "This workout combines mat pilates and resistance training to target all major and minor muscle groups in the body. Utilizing various props and light dumbbells, the class moves to the beat of the music to flow quickly between exercises."
+    },
+    {
+      "start_time": "10:30am",
+      "end_time": "11:30am",
+      "class_name": "Zumba\u00ae",
+      "studio": "Fitness Studio",
+      "instructor": "",
+      "location": "Central Park",
+      "category": "FIT",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-zumba-central-park/103295",
+      "description": "Zumba\u00ae combines high energy, captivating music with Latin inspired moves that will leave you asking for more. Zumba\u00ae is a \"feel good\" total workout, mixing low and high intensity moves for an interval style, calorie burning dance fitness party! All levels welcome."
+    }
+  ]
+}

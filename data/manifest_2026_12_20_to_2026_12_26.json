@@ -1,0 +1,58 @@
+{
+  "week_start": "2026-12-20",
+  "week_end": "2026-12-26",
+  "display_range": "December 20 - December 26, 2026",
+  "last_scraped": "2026-12-08T00:15:01.993695Z",
+  "source": "activenet",
+  "days": [
+    {
+      "date": "2026-12-20",
+      "day_name": "Sunday",
+      "display_date": "Sunday, December 20, 2026",
+      "event_count": 4,
+      "file": "denver_2026_12_20.json"
+    },
+    {
+      "date": "2026-12-21",
+      "day_name": "Monday",
+      "display_date": "Monday, December 21, 2026",
+      "event_count": 42,
+      "file": "denver_2026_12_21.json"
+    },
+    {
+      "date": "2026-12-22",
+      "day_name": "Tuesday",
+      "display_date": "Tuesday, December 22, 2026",
+      "event_count": 76,
+      "file": "denver_2026_12_22.json"
+    },
+    {
+      "date": "2026-12-23",
+      "day_name": "Wednesday",
+      "display_date": "Wednesday, December 23, 2026",
+      "event_count": 25,
+      "file": "denver_2026_12_23.json"
+    },
+    {
+      "date": "2026-12-24",
+      "day_name": "Thursday",
+      "display_date": "Thursday, December 24, 2026",
+      "event_count": 17,
+      "file": "denver_2026_12_24.json"
+    },
+    {
+      "date": "2026-12-25",
+      "day_name": "Friday",
+      "display_date": "Friday, December 25, 2026",
+      "event_count": 0,
+      "file": "denver_2026_12_25.json"
+    },
+    {
+      "date": "2026-12-26",
+      "day_name": "Saturday",
+      "display_date": "Saturday, December 26, 2026",
+      "event_count": 22,
+      "file": "denver_2026_12_26.json"
+    }
+  ]
+}

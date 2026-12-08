@@ -60,19 +60,10 @@ jobs:
         with:
           python-version: '3.11'
       
-      - name: Install Chrome
-        uses: browser-actions/setup-chrome@v1
-        with:
-          chrome-version: stable
-      
-      - name: Install dependencies
-        run: |
-          pip install selenium webdriver-manager
-      
       - name: Run scraper
         run: |
           cd src
-          python scrape_schedule.py --current-only
+          python scrape_activenet.py
       
       - name: Check for changes
         id: check_changes

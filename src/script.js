@@ -72,7 +72,7 @@
   async function loadDistancesData() {
     // First load static Google Maps data (always available as fallback)
     try {
-      const response = await fetch('data/rec_centers_distances.json');
+      const response = await fetchData('data/rec_centers_distances.json');
       if (response.ok) {
         staticDistancesData = await response.json();
         distancesData = staticDistancesData; // Use as default
@@ -305,7 +305,7 @@
 
   async function loadPoolSchedules() {
     try {
-      const response = await fetch('data/pool_schedules.json');
+      const response = await fetchData('data/pool_schedules.json');
       if (response.ok) {
         poolSchedules = await response.json();
       }
@@ -415,7 +415,7 @@
   // Load class descriptions
   async function loadClassDescriptions() {
     try {
-      const response = await fetch('data/class_descriptions.json');
+      const response = await fetchData('data/class_descriptions.json');
       if (response.ok) {
         classDescriptions = await response.json();
         console.log('Loaded descriptions for', Object.keys(classDescriptions).length, 'classes');
@@ -505,7 +505,9 @@
       cancelled: ev.cancelled || false,
       requiresSignup: ev.requires_signup || false,
       classFull: ev.class_full || false,
-      joinWaitlist: ev.join_waitlist || false
+      joinWaitlist: ev.join_waitlist || false,
+      detailUrl: ev.detail_url || '',
+      description: ev.description || ''
     }));
     allData = allData.concat(poolEventsForDay(dayData));
     
@@ -725,13 +727,13 @@
       const actions = el('div', 'event-actions');
       const calLink = createGoogleCalendarLink(item, gymName);
       actions.innerHTML = `<a href="${calLink}" target="_blank" class="event-btn cal-btn" title="Add to Google Calendar">📅</a>`;
-      if (item.requiresSignup) {
+      if (item.requiresSignup && item.detailUrl) {
         const signUpBtn = el('button', 'event-btn signup-btn');
         signUpBtn.innerHTML = '🎟️';
         signUpBtn.title = item.joinWaitlist ? 'Join Waitlist' : 'Sign Up / Reserve';
         signUpBtn.addEventListener('click', (e) => {
           e.stopPropagation();
-          showExternalLinkModal(item.className, gymName, item.joinWaitlist, currentScheduleDate());
+          showExternalLinkModal(item.className, gymName, item.joinWaitlist, currentScheduleDate(), item.detailUrl);
         });
         actions.appendChild(signUpBtn);
       }
@@ -997,42 +999,6 @@
     return `${year}${month}${day}T${String(hours).padStart(2, '0')}${String(mins).padStart(2, '0')}00`;
   }
   
-  // GroupEx location ids. The public schedule only filters when the link includes l=.
-  const GROUPEX_LOCATIONS = {
-    '5090 Broadway': '5762',
-    'Ashland': '5744',
-    'Athmar': '5745',
-    'Aztlan': '5746',
-    'Barnum': '5747',
-    'Broadway': '5762',
-    'Carla Madison': '5743',
-    'Central Park': '5205',
-    'College View': '5748',
-    'Cook Park': '5208',
-    'Eisenhower': '5203',
-    'Glenarm': '5749',
-    'Green Valley Ranch': '5750',
-    'Harvard Gulch': '5211',
-    'Harvey Park': '5212',
-    'Hiawatha Davis Jr.': '5679',
-    'Highland': '5687',
-    'Johnson': '5751',
-    'La Alma': '5752',
-    'La Familia': '5753',
-    'Martin Luther King Jr.': '5754',
-    'Montbello': '5213',
-    'Montclair': '5755',
-    'Platt Park': '5201',
-    'Ruby Hill Park': '5215',
-    'Rude': '5756',
-    'Scheitler': '5757',
-    'Southwest': '5758',
-    'St. Charles': '5218',
-    'Swansea': '5759',
-    'Twentieth Street': '5760',
-    'Washington Park': '5217'
-  };
-
   function currentScheduleDate() {
     return weekManifest?.days?.[currentDayIndex]?.date || '';
   }
@@ -1049,22 +1015,14 @@
     });
   }
 
-  function groupExUrl(gymName, dateStr) {
-    const id = GROUPEX_LOCATIONS[gymName];
-    const params = new URLSearchParams();
-    if (id) params.set('l', id);
-    if (dateStr) params.set('date', dateStr);
-    const query = params.toString();
-    return query ? `groupex.html?${query}` : 'groupex.html';
-  }
-
-  // Show confirmation modal before navigating to external sign-up page
-  function showExternalLinkModal(className, gymName, isWaitlist, dateStr) {
+  // Show confirmation modal before navigating to the ActiveNet activity page
+  function showExternalLinkModal(className, gymName, isWaitlist, dateStr, destination) {
+    if (!destination) return;
     // Remove existing modal if any
     const existingModal = qs('.event-modal-overlay');
     if (existingModal) existingModal.remove();
     
-    const signUpLink = groupExUrl(gymName, dateStr);
+    const signUpLink = destination;
     const when = formatWeekdayLong(dateStr);
     const actionVerb = isWaitlist ? 'join the waitlist for' : 'sign up for';
     const buttonLabel = isWaitlist ? '✓ Continue to Join Waitlist' : '✓ Continue to Sign Up';
@@ -1082,9 +1040,9 @@
           <strong>${className}</strong>
           <span>at ${gymName}${when ? ` on ${when}` : ''}</span>
         </div>
-        <p class="external-link-url">GroupEx will open on:</p>
-        <code class="external-link-destination">${gymName}${when ? ` · ${when}` : ''}</code>
-        <p class="external-link-note">This is the official GroupExPro scheduling site for Denver Recreation Centers.</p>
+        <p class="external-link-url">Denver's activity page will open:</p>
+        <code class="external-link-destination">${signUpLink}</code>
+        <p class="external-link-note">Registration is on Denver Parks & Recreation's ActiveNet site. Drop-in fitness classes no longer take an online reservation.</p>
       </div>
       <div class="modal-actions">
         <button class="modal-btn primary continue-btn">${buttonLabel}</button>
@@ -1115,6 +1073,14 @@
     });
   }
 
+  function escapeHtml(value) {
+    return String(value || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
   function showEventModal(item, gymName) {
     // Remove existing modal if any
     const existingModal = qs('.event-modal-overlay');
@@ -1134,10 +1100,10 @@
     const calLink = createGoogleCalendarLink(item, gymName);
     const signUpLink = item.isPool && item.scheduleUrl
       ? item.scheduleUrl
-      : groupExUrl(gymName, dateStr);
-    const externalLabel = item.isPool ? 'View pool schedule' : 'See More on GroupExPro';
+      : (item.detailUrl || '');
+    const externalLabel = item.isPool ? 'View pool schedule' : 'See activity';
     
-    const description = getClassDescription(item.className);
+    const description = escapeHtml(item.description || getClassDescription(item.className));
     const shownTitle = poolEventTitle(item);
     const poolNote = item.isPool && item.note ? item.note : '';
     const staleNote = item.isPool && item.staleThrough
@@ -1166,7 +1132,7 @@
         </div>
       ` : item.isPool ? '' : `
         <div class="modal-description">
-          <p><em>No description available. Click "See More" on GroupExPro for details.</em></p>
+          <p><em>No description available.</em></p>
         </div>
       `}
       ${staleNote ? `<div class="modal-signup-reminder-note">${staleNote}</div>` : ''}
@@ -1178,10 +1144,10 @@
         ${!item.cancelled ? `
           ${showSignupReminder && reminderCalLink ? `<a href="${reminderCalLink}" target="_blank" class="modal-btn secondary reminder-cal-btn">🔔 Add reminder for when sign-up opens</a>` : ''}
           <a href="${calLink}" target="_blank" class="modal-btn primary">📅 Add to Calendar</a>
-          ${item.requiresSignup && !showSignupReminder && (!item.classFull || item.joinWaitlist) ? `<button class="modal-btn secondary signup-external-btn">${item.joinWaitlist ? '🎟️ Join Waitlist' : '🎟️ Sign Up / Reserve'}</button>` : ''}
-          <a href="${signUpLink}" target="_blank" class="modal-btn tertiary">${externalLabel}</a>
+          ${item.requiresSignup && item.detailUrl && !showSignupReminder && (!item.classFull || item.joinWaitlist) ? `<button class="modal-btn secondary signup-external-btn">${item.joinWaitlist ? '🎟️ Join Waitlist' : '🎟️ Sign Up / Reserve'}</button>` : ''}
+          ${signUpLink ? `<a href="${signUpLink}" target="_blank" class="modal-btn tertiary">${externalLabel}</a>` : ''}
         ` : `
-          <a href="${signUpLink}" target="_blank" class="modal-btn secondary">${item.isPool ? 'View pool schedule' : 'View on GroupExPro'}</a>
+          ${signUpLink ? `<a href="${signUpLink}" target="_blank" class="modal-btn secondary">${item.isPool ? 'View pool schedule' : 'View activity'}</a>` : ''}
         `}
       </div>
     `;
@@ -1194,7 +1160,7 @@
     if (signupBtn) {
       signupBtn.addEventListener('click', () => {
         overlay.remove();
-        showExternalLinkModal(item.className, gymName, item.joinWaitlist, dateStr);
+        showExternalLinkModal(item.className, gymName, item.joinWaitlist, dateStr, item.detailUrl);
       });
     }
     
@@ -1709,10 +1675,14 @@
     });
   }
 
+  function fetchData(url) {
+    return fetch(url, { cache: 'no-store' });
+  }
+
   async function loadDayData(filename) {
     status('Loading data...');
     try {
-      const response = await fetch(`data/${filename}`);
+      const response = await fetchData(`data/${filename}`);
       if (!response.ok) {
         throw new Error(`Failed to load ${filename}`);
       }
@@ -1728,7 +1698,7 @@
 
   async function loadMasterManifest() {
     try {
-      const response = await fetch('data/master_manifest.json');
+      const response = await fetchData('data/master_manifest.json');
       if (response.ok) {
         masterManifest = await response.json();
         currentWeekIndex = weekIndexForDenverToday();
@@ -1777,7 +1747,7 @@
     status(`Loading ${weekInfo.display_range}...`);
     
     try {
-      const response = await fetch(`data/${weekInfo.file}`);
+      const response = await fetchData(`data/${weekInfo.file}`);
       if (!response.ok) {
         throw new Error(`Failed to load ${weekInfo.file}`);
       }
@@ -1812,7 +1782,7 @@
         await loadWeekByIndex(currentWeekIndex);
       } else {
         // Fallback to single week_manifest.json
-        const response = await fetch('data/week_manifest.json');
+        const response = await fetchData('data/week_manifest.json');
         if (!response.ok) {
           throw new Error('Failed to load week_manifest.json');
         }
@@ -1868,7 +1838,7 @@
       const [y, m, day] = dateStr.split('-');
       displayDate = `${months[parseInt(m, 10) - 1]} ${parseInt(day, 10)}, ${y}`;
     }
-    el.textContent = `Schedule data as of ${displayDate}. Check GroupExPro for current availability.`;
+    el.textContent = `Schedule data as of ${displayDate}. Classes come from each rec center's ActiveNet calendar.`;
     el.style.display = 'block';
   }
 
