@@ -303,6 +303,17 @@
     modal.querySelector('.cancel-btn').addEventListener('click', () => overlay.remove());
   }
 
+  let gymSchedules = null;
+
+  async function loadGymSchedules() {
+    try {
+      const response = await fetchData('data/gym_schedules.json');
+      if (response.ok) gymSchedules = await response.json();
+    } catch (e) {
+      console.log('No gymnasium schedules available');
+    }
+  }
+
   async function loadPoolSchedules() {
     try {
       const response = await fetchData('data/pool_schedules.json');
@@ -412,6 +423,47 @@
     return events;
   }
 
+  // Open-gym hours from the Gymnasium poster. Reserved programs stay with classes.
+  function gymEventsForDay(dayData) {
+    if (!gymSchedules || !dayData?.date || !dayData?.day_name) return [];
+    const date = dayData.date;
+    const events = [];
+    (gymSchedules.centers || []).forEach(center => {
+      const seasons = center.seasons || [];
+      const covering = seasons.filter(season => seasonCovers(season, date));
+      let season = covering.sort((a, b) => (b.valid_from || '').localeCompare(a.valid_from || ''))[0];
+      let staleThrough = '';
+      if (!season) {
+        const past = seasons.filter(item => item.valid_through && item.valid_through < date && (item.days && Object.keys(item.days).length));
+        season = past.sort((a, b) => b.valid_through.localeCompare(a.valid_through))[0];
+        if (season) staleThrough = season.valid_through;
+      }
+      if (!season) return;
+      (season.days?.[dayData.day_name] || []).forEach(block => {
+        events.push({
+          gym: center.gym,
+          className: block.name,
+          category: 'Gymnasium',
+          studio: 'Gymnasium',
+          instructor: '',
+          start: block.start,
+          end: block.end,
+          cancelled: false,
+          requiresSignup: false,
+          classFull: false,
+          joinWaitlist: false,
+          isGym: true,
+          note: block.note || '',
+          description: block.note || '',
+          scheduleUrl: center.url,
+          seasonLabel: season.label || 'Gymnasium',
+          staleThrough
+        });
+      });
+    });
+    return events;
+  }
+
   // Load class descriptions
   async function loadClassDescriptions() {
     try {
@@ -509,11 +561,11 @@
       detailUrl: ev.detail_url || '',
       description: ev.description || ''
     }));
-    allData = allData.concat(poolEventsForDay(dayData));
+    allData = allData.concat(poolEventsForDay(dayData), gymEventsForDay(dayData));
     
-    // Get unique gyms and classes sorted. Pool sessions have their own toggles.
+    // Get unique gyms and classes sorted. Pool and gymnasium hours have their own toggles.
     allGyms = [...new Set(allData.map(d => d.gym))].sort();
-    allClasses = [...new Set(allData.filter(d => !d.isPool).map(d => d.className))].sort();
+    allClasses = [...new Set(allData.filter(d => !d.isPool && !d.isGym).map(d => d.className))].sort();
     
     return groupDataByGym(allData);
   }
@@ -684,7 +736,7 @@
     const visibleStart = Math.max(startMins, startHour * 60);
     const visibleEnd = Math.min(endMins, endHour * 60);
     const topPx = (visibleStart - startHour * 60) / 60 * hourHeight;
-    const heightPx = Math.max(item.isPool ? 18 : 24, (visibleEnd - visibleStart) / 60 * hourHeight);
+    const heightPx = Math.max(item.isPool || item.isGym ? 18 : 24, (visibleEnd - visibleStart) / 60 * hourHeight);
 
     const ev = el('div', 'event');
     if (item.isPool) {
@@ -692,6 +744,11 @@
       if (item.staleThrough) {
         ev.classList.add('pool-stale');
         ev.title = `Last posted schedule ended ${formatLongDate(item.staleThrough)}. No newer schedule is on the rec center page. Check the site or call to confirm.`;
+      }
+    } else if (item.isGym) {
+      ev.classList.add('gym-event');
+      if (item.staleThrough) {
+        ev.title = `Last posted gymnasium schedule ended ${formatLongDate(item.staleThrough)}. No newer schedule is on the rec center page. Check the site or call to confirm.`;
       }
     } else {
       ev.style.background = gymColor;
@@ -710,10 +767,10 @@
 
     const eventTitle = poolEventTitle(item);
     ev.innerHTML = `<div class="title">${eventTitle}</div><div class="meta">${item.start} - ${item.end}</div>`;
-    if (!item.isPool && item.studio) {
+    if (!item.isPool && !item.isGym && item.studio) {
       ev.innerHTML += `<div class="studio">${item.studio}</div>`;
     }
-    if (!item.isPool && item.category) {
+    if (!item.isPool && !item.isGym && item.category) {
       ev.innerHTML += `<div class="category">${item.category}</div>`;
     }
     if (item.cancelled) {
@@ -723,7 +780,7 @@
       ev.innerHTML += `<div class="class-full-label">Class Full</div>`;
     }
 
-    if (!item.cancelled && !item.isPool) {
+    if (!item.cancelled && !item.isPool && !item.isGym) {
       const actions = el('div', 'event-actions');
       const calLink = createGoogleCalendarLink(item, gymName);
       actions.innerHTML = `<a href="${calLink}" target="_blank" class="event-btn cal-btn" title="Add to Google Calendar">📅</a>`;
@@ -857,7 +914,8 @@
       grid.style.minHeight = totalHeight + 'px';
 
       const sortedItems = gymData.items.slice().sort((a, b) => timeToMinutes(a.start) - timeToMinutes(b.start));
-      const classItems = sortedItems.filter(item => !item.isPool);
+      const classItems = sortedItems.filter(item => !item.isPool && !item.isGym);
+      const gymItems = sortedItems.filter(item => item.isGym);
       const lapItems = sortedItems.filter(item => item.isPool && item.pool === 'lap');
       const leisureItems = sortedItems.filter(item => item.isPool && item.pool === 'leisure');
 
@@ -869,6 +927,20 @@
       const columnBody = el('div', 'column-body');
       columnBody.style.height = totalHeight + 'px';
       columnBody.appendChild(grid);
+
+      if (gymItems.length) {
+        col.classList.add('has-gym');
+        const rail = el('div', 'gym-rail');
+        rail.style.height = totalHeight + 'px';
+        rail.title = 'Gymnasium';
+        const lane = el('div', 'gym-lane');
+        const gymPositions = calculateEventColumns(gymItems, startHour, endHour);
+        gymItems.forEach((item, idx) => {
+          appendScheduleEvent(lane, item, gymName, gymColor, gymPositions[idx], startHour, endHour, hourHeight);
+        });
+        rail.appendChild(lane);
+        columnBody.appendChild(rail);
+      }
 
       if (lapItems.length || leisureItems.length) {
         col.classList.add('has-pools');
@@ -918,7 +990,16 @@
       const who = list.length === 1
         ? list[0]
         : `${list.slice(0, -1).join(', ')} and ${list[list.length - 1]}`;
-      return `${who} last posted a pool schedule through ${formatLongDate(through)}`;
+      const gymnasium = [...names].some(name => {
+        const gymData = gyms.find(item => item.gym === name);
+        return (gymData?.items || []).some(item => item.isGym && item.staleThrough === through);
+      });
+      const pool = [...names].some(name => {
+        const gymData = gyms.find(item => item.gym === name);
+        return (gymData?.items || []).some(item => item.isPool && item.staleThrough === through);
+      });
+      const what = [pool ? 'pool schedule' : '', gymnasium ? 'gymnasium schedule' : ''].filter(Boolean).join(' and ');
+      return `${who} last posted a ${what || 'schedule'} through ${formatLongDate(through)}`;
     });
     const banner = el('div', 'pool-stale-banner');
     banner.textContent = `${sentences.join('. ')}. No newer schedule is on the rec center page, so these hours may be out of date. Check the site or call to confirm.`;
@@ -975,7 +1056,9 @@
     const title = encodeURIComponent(`${item.className} @ ${gymName}`);
     const detailLines = item.isPool
       ? [item.studio, item.note, item.seasonLabel ? `${item.seasonLabel} pool schedule` : ''].filter(Boolean)
-      : [`Class: ${item.className}`, `Studio: ${item.studio || 'N/A'}`, `Category: ${item.category || 'N/A'}`, `Instructor: ${item.instructor || 'N/A'}`];
+      : item.isGym
+        ? ['Gymnasium', item.note, item.seasonLabel ? `${item.seasonLabel} gymnasium schedule` : ''].filter(Boolean)
+        : [`Class: ${item.className}`, `Studio: ${item.studio || 'N/A'}`, `Category: ${item.category || 'N/A'}`, `Instructor: ${item.instructor || 'N/A'}`];
     const details = encodeURIComponent(detailLines.join('\n'));
     const location = encodeURIComponent(`${gymName} Recreation Center, Denver, CO`);
     
@@ -1098,12 +1181,12 @@
     const modal = el('div', 'event-modal');
     
     const calLink = createGoogleCalendarLink(item, gymName);
-    const signUpLink = item.isPool && item.scheduleUrl
+    const signUpLink = (item.isPool || item.isGym) && item.scheduleUrl
       ? item.scheduleUrl
       : (item.detailUrl || '');
-    const externalLabel = item.isPool ? 'View pool schedule' : 'See activity';
+    const externalLabel = item.isPool ? 'View pool schedule' : item.isGym ? 'View gym schedule' : 'See activity';
     
-    const description = escapeHtml(item.description || getClassDescription(item.className));
+    const description = escapeHtml(item.isGym ? (item.note || '') : (item.description || getClassDescription(item.className)));
     const shownTitle = poolEventTitle(item);
     const poolNote = item.isPool && item.note ? item.note : '';
     const staleNote = item.isPool && item.staleThrough
@@ -1111,7 +1194,9 @@
       : '';
     const seasonNote = item.isPool && item.seasonLabel
       ? `${item.seasonLabel} schedule from the ${gymName} rec center page. Subject to change.`
-      : '';
+      : item.isGym && item.seasonLabel
+        ? `${item.seasonLabel} gymnasium schedule from the ${gymName} rec center page. Subject to change.`
+        : '';
     
     modal.innerHTML = `
       <button class="modal-close" title="Close">&times;</button>
@@ -1121,8 +1206,8 @@
       <div class="modal-details">
         <div class="modal-row"><span class="modal-label">Location:</span> ${gymName}</div>
         <div class="modal-row"><span class="modal-label">${item.isPool ? 'Pool:' : 'Studio:'}</span> ${item.studio || 'N/A'}</div>
-        ${item.isPool ? '' : `<div class="modal-row"><span class="modal-label">Category:</span> ${item.category || 'N/A'}</div>`}
-        ${item.isPool ? '' : `<div class="modal-row"><span class="modal-label">Instructor:</span> ${item.instructor || 'N/A'}</div>`}
+        ${item.isPool || item.isGym ? '' : `<div class="modal-row"><span class="modal-label">Category:</span> ${item.category || 'N/A'}</div>`}
+        ${item.isPool || item.isGym ? '' : `<div class="modal-row"><span class="modal-label">Instructor:</span> ${item.instructor || 'N/A'}</div>`}
       </div>
       ${item.cancelled ? `<div class="modal-cancelled">⚠️ ${item.closureReason || 'This class has been CANCELLED'}</div>` : ''}
       ${description ? `
@@ -1130,7 +1215,7 @@
           <strong>Description:</strong>
           <p>${description}</p>
         </div>
-      ` : item.isPool ? '' : `
+      ` : item.isPool || item.isGym ? '' : `
         <div class="modal-description">
           <p><em>No description available.</em></p>
         </div>
@@ -1147,7 +1232,7 @@
           ${item.requiresSignup && item.detailUrl && !showSignupReminder && (!item.classFull || item.joinWaitlist) ? `<button class="modal-btn secondary signup-external-btn">${item.joinWaitlist ? '🎟️ Join Waitlist' : '🎟️ Sign Up / Reserve'}</button>` : ''}
           ${signUpLink ? `<a href="${signUpLink}" target="_blank" class="modal-btn tertiary">${externalLabel}</a>` : ''}
         ` : `
-          ${signUpLink ? `<a href="${signUpLink}" target="_blank" class="modal-btn secondary">${item.isPool ? 'View pool schedule' : 'View activity'}</a>` : ''}
+          ${signUpLink ? `<a href="${signUpLink}" target="_blank" class="modal-btn secondary">${item.isPool ? 'View pool schedule' : item.isGym ? 'View gym schedule' : 'View activity'}</a>` : ''}
         `}
       </div>
     `;
@@ -1365,6 +1450,7 @@
   let hideNonClasses = true; // Hide non-class activities like "Pool Closed", "Gym Closed"
   let showLapPool = localStorage.getItem('swimcal_pool_lap') !== '0';
   let showLeisurePool = localStorage.getItem('swimcal_pool_leisure') !== '0';
+  let showGymnasium = localStorage.getItem('swimcal_gymnasium') !== '0';
   let filtersInitialized = false;
   
   // List of non-class activities (not actual classes/activities)
@@ -1386,8 +1472,10 @@
     const hideNonClassesCheckbox = qs('#hide-non-classes');
     const showLapPoolCheckbox = qs('#show-lap-pool');
     const showLeisurePoolCheckbox = qs('#show-leisure-pool');
+    const showGymnasiumCheckbox = qs('#show-gymnasium');
     if (showLapPoolCheckbox) showLapPoolCheckbox.checked = showLapPool;
     if (showLeisurePoolCheckbox) showLeisurePoolCheckbox.checked = showLeisurePool;
+    if (showGymnasiumCheckbox) showGymnasiumCheckbox.checked = showGymnasium;
 
     // Setup gym dropdown (no limit now since we use distance sorting)
     setupDropdown('gym', allGyms, Infinity);
@@ -1427,6 +1515,13 @@
       showLeisurePoolCheckbox.addEventListener('change', () => {
         showLeisurePool = showLeisurePoolCheckbox.checked;
         localStorage.setItem('swimcal_pool_leisure', showLeisurePool ? '1' : '0');
+        applyFilters();
+      });
+    }
+    if (showGymnasiumCheckbox) {
+      showGymnasiumCheckbox.addEventListener('change', () => {
+        showGymnasium = showGymnasiumCheckbox.checked;
+        localStorage.setItem('swimcal_gymnasium', showGymnasium ? '1' : '0');
         applyFilters();
       });
     }
@@ -1605,6 +1700,9 @@
     if (!showLeisurePool) {
       filtered = filtered.filter(d => d.pool !== 'leisure');
     }
+    if (!showGymnasium) {
+      filtered = filtered.filter(d => !d.isGym);
+    }
     
     // If specific gyms are manually selected, use those
     // Otherwise, we'll apply the limit in groupDataByGym
@@ -1613,7 +1711,7 @@
     }
     
     if (selectedClasses.length > 0) {
-      filtered = filtered.filter(d => d.isPool || selectedClasses.includes(d.className));
+      filtered = filtered.filter(d => d.isPool || d.isGym || selectedClasses.includes(d.className));
     }
     
     if (searchQuery) {
@@ -1957,6 +2055,7 @@
     await loadDistancesData();
     await loadClassDescriptions();
     await loadPoolSchedules();
+    await loadGymSchedules();
     await loadWeekManifest();
   }
   

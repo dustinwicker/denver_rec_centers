@@ -1,0 +1,3707 @@
+{
+  "generated": "2026-12-08T00:53:19.946843Z",
+  "centers": [
+    {
+      "gym": "5090 Broadway",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/5090-Broadway-Recreation-Center",
+      "schedule_id": "DAG9wqaWN9c",
+      "canva_token": "BSpXnBYcc82Ji5Sl05svRg",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Pickleball",
+                "start": "9:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "5:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "9:30am",
+                "end": "5:15pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "9:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "1:30pm",
+                "end": "3:45pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Pickleball",
+                "start": "9:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "6:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Pickleball",
+                "start": "9:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "4:15pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "2:30pm"
+              }
+            ]
+          },
+          "valid_from": "2026-09-03"
+        }
+      ]
+    },
+    {
+      "gym": "Ashland",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Ashland-Recreation-Center",
+      "schedule_id": "DAG9wtij2Gg",
+      "canva_token": "jQISfSdFW69NxK1xhGYiJQ",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Ys Basketball Gym Closed",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Ys Basketball Gym Closed",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Ys Basketball Gym Closed",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Ys Basketball Gym Closed",
+                "start": "4:00pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "9:30am"
+              },
+              {
+                "name": "Ys Basketball Gym Closed",
+                "start": "9:30am",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "gym": "Athmar",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Athmar-Recreation-Center",
+      "schedule_id": "DAG9wgIyASc",
+      "canva_token": "eTxlmJwngwhhf3X_nWFhYA",
+      "seasons": [
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:15am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "6:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "6:30pm",
+                "end": "8:50pm",
+                "note": "Registration required."
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "10:00am"
+              },
+              {
+                "name": "Zumba",
+                "start": "10:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "6:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "6:30pm",
+                "end": "8:50pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:15am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "5:30pm",
+                "end": "8:50pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Pick Up Basketball",
+                "start": "12:15pm",
+                "end": "2:15pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:30pm",
+                "end": "6:30pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:30pm",
+                "end": "8:50pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "12:15pm"
+              },
+              {
+                "name": "Pick Up Basketball",
+                "start": "12:15pm",
+                "end": "2:15pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "3:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "3:30pm",
+                "end": "5:30pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "5:30pm",
+                "end": "8:50pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Zumba",
+                "start": "9:00am",
+                "end": "10:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:30am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "12:00pm",
+                "end": "1:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "2:50pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "3:50pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "gym": "Aztlan",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Aztlan-Recreation-Center",
+      "schedule_id": "DAG9ws1NlsA",
+      "canva_token": "bOGaBtWhshyN6zO1ienQMQ",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Drop-in Pickelball",
+                "start": "10:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Zumba",
+                "start": "12:15pm",
+                "end": "1:15pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "18+ Full Court Basketball",
+                "start": "5:30pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "7:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Zumba",
+                "start": "10:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "1:30pm"
+              }
+            ]
+          },
+          "valid_from": "2026-01-15"
+        }
+      ]
+    },
+    {
+      "gym": "Barnum",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Barnum-Recreation-Center",
+      "schedule_id": "DAG9wgt-Upk",
+      "canva_token": "e6iI-Wlx2RZltiM3ed6_kg",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:00pm",
+                "end": "2:00pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "4:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:00pm",
+                "end": "2:00pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "4:45pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:00pm",
+                "end": "2:00pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "4:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:15pm",
+                "end": "3:45pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-15",
+          "valid_through": "2027-03-06"
+        },
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Functional Fit 50+",
+                "start": "10:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Tai Chi",
+                "start": "12:00pm",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:00pm",
+                "end": "2:00pm",
+                "note": "18+"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Gentle Yoga 50+",
+                "start": "10:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:00pm",
+                "end": "2:00pm",
+                "note": "18+"
+              },
+              {
+                "name": "Karaoke Club",
+                "start": "1:30pm",
+                "end": "2:30pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "V.o.a Lunch 60+",
+                "start": "11:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Zumba",
+                "start": "5:30pm",
+                "end": "6:30pm"
+              },
+              {
+                "name": "Line Dancing: Intermediate",
+                "start": "6:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Full Court Basketball",
+                "start": "12:00pm",
+                "end": "2:00pm",
+                "note": "18+"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "1:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "30am",
+                "start": "10:30am",
+                "end": "11:00am"
+              }
+            ]
+          },
+          "valid_from": "2026-11-15",
+          "valid_through": "2027-03-06"
+        }
+      ]
+    },
+    {
+      "gym": "Carla Madison",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Carla-Madison-Recreation-Center",
+      "schedule_id": "DAG9wmjQGgw",
+      "canva_token": "LV5itlffMPPv7bctz6-h-A",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:30pm",
+                "end": "9:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:30pm",
+                "end": "6:00pm"
+              },
+              {
+                "name": "CWS Women's Comp Basketball",
+                "start": "6:00pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:30pm",
+                "end": "6:00pm"
+              },
+              {
+                "name": "CWS Men's Rec Basketball",
+                "start": "6:00pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:30pm",
+                "end": "6:00pm"
+              },
+              {
+                "name": "CWS Men's Int Basketball",
+                "start": "6:00pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:30pm",
+                "end": "6:15pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:15pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Drop-in Women's Basketball",
+                "start": "8:00am",
+                "end": "10:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "11:45am",
+                "end": "1:15pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Open Gym",
+                "start": "9:30am",
+                "end": "3:45pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-07",
+          "valid_through": "2027-03-19"
+        }
+      ]
+    },
+    {
+      "gym": "Central Park",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Central-Park-Recreation-Center",
+      "schedule_id": "DAG9wlvSQE4",
+      "canva_token": "p28xkysrUJ8xUY6ZJu_Sww",
+      "seasons": [
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "5:30am",
+                "end": "7:30am",
+                "note": "15+"
+              },
+              {
+                "name": "Court Cleaning",
+                "start": "7:30am",
+                "end": "8:45am",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:45am",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Youth Baskeyball",
+                "start": "4:00pm",
+                "end": "8:45pm",
+                "note": "Gym closed"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Adult Pickup Full Court",
+                "start": "11:00am",
+                "end": "2:00pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:00pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Baskeyball",
+                "start": "4:30pm",
+                "end": "6:00pm",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Adult Basketball",
+                "start": "6:00pm",
+                "end": "9:30pm",
+                "note": "Gym CLosed"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "5:30am",
+                "end": "7:30am",
+                "note": "15+"
+              },
+              {
+                "name": "Court Cleaning",
+                "start": "7:30am",
+                "end": "8:45am",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:45am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "6:00pm",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Adult Basketball",
+                "start": "6:00pm",
+                "end": "9:30pm",
+                "note": "Gym CLosed"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Adult Pickup",
+                "start": "11:00am",
+                "end": "2:00pm",
+                "note": "Gym Closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:00pm",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:00pm",
+                "end": "8:00pm",
+                "note": "Gym closed"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "7:30am"
+              },
+              {
+                "name": "Court Cleaning",
+                "start": "7:30am",
+                "end": "8:45am",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:45am",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Youth Basketabll",
+                "start": "4:00pm",
+                "end": "8:15pm",
+                "note": "Gym closed"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Basketball",
+                "start": "8:30am",
+                "end": "10:15am",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:15am",
+                "end": "3:15pm"
+              },
+              {
+                "name": "Cleaning",
+                "start": "3:15pm",
+                "end": "4:15pm",
+                "note": "Gym closed"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Youth & Family Open Gym",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Drop-in Volleyball",
+                "start": "11:30am",
+                "end": "3:30pm",
+                "note": "All Ages: 2 Nets available"
+              }
+            ]
+          },
+          "valid_from": "2026-11-29",
+          "valid_through": "2026-12-12"
+        },
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "5:30am",
+                "end": "7:30am",
+                "note": "15+"
+              },
+              {
+                "name": "Cleaning",
+                "start": "7:30am",
+                "end": "9:00am",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "4:15pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "8:30pm",
+                "note": "Gym closed"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Adult Pickup Full Court",
+                "start": "11:00am",
+                "end": "2:00pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:00pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Adult Basketball",
+                "start": "6:00pm",
+                "end": "9:30pm",
+                "note": "Gym CLosed"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "5:30am",
+                "end": "7:30am",
+                "note": "15+"
+              },
+              {
+                "name": "Cleaning",
+                "start": "7:30am",
+                "end": "9:00am",
+                "note": "Gym closed"
+              },
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "6:00pm"
+              },
+              {
+                "name": "Adult Basketball",
+                "start": "6:00pm",
+                "end": "9:30pm",
+                "note": "Gym CLosed"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "5:30am",
+                "end": "3:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "3:30pm",
+                "end": "7:00pm",
+                "note": "GYM CLOSED"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Youth Basketball",
+                "start": "3:30pm",
+                "end": "8:15pm",
+                "note": "GYM CLOSED"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Basketball",
+                "start": "8:00am",
+                "end": "10:30am",
+                "note": "GYM CLOSED"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:30am",
+                "end": "3:15pm"
+              },
+              {
+                "name": "Cleaning",
+                "start": "3:15pm",
+                "end": "4:15pm",
+                "note": "Gym closed"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Youth & Family Open Gym",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Drop-in Volleyball",
+                "start": "11:30am",
+                "end": "3:30pm",
+                "note": "All Ages: 2 Nets available"
+              }
+            ]
+          },
+          "valid_from": "2026-11-28",
+          "valid_through": "2027-03-02"
+        }
+      ]
+    },
+    {
+      "gym": "College View",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/College-View-Recreation-Center",
+      "schedule_id": "DAG9wje5R8g",
+      "canva_token": "BEBFVTF3ycRhyOhPfPB9Rg",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "12:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:00pm",
+                "end": "7:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "12:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Basketball",
+                "start": "10:00am",
+                "end": "2:00pm",
+                "note": "Registration required."
+              }
+            ]
+          },
+          "valid_from": "2026-01-16"
+        }
+      ]
+    },
+    {
+      "gym": "Cook Park",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Cook-Park-Recreation-Center",
+      "schedule_id": "DAG9wrY_2ro",
+      "canva_token": "TbYvC9PascfdUJXPC1ezNg",
+      "seasons": [
+        {
+          "label": "Winter  2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Advanced Pickleball",
+                "start": "7:30am",
+                "end": "9:00am",
+                "note": "Registration required."
+              },
+              {
+                "name": "Line Dancing",
+                "start": "10:00am",
+                "end": "11:30am"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "1:00pm",
+                "end": "2:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:30pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "50+ Cardio And Strength",
+                "start": "9:30am",
+                "end": "10:30am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "1:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:30pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "10:00am"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "10:30am",
+                "end": "11:30am"
+              },
+              {
+                "name": "50+ Gentle Yoga",
+                "start": "1:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Youth Basketball",
+                "start": "6:30am",
+                "end": "9:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:30am",
+                "end": "11:30am"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "9:30am",
+                "end": "10:30am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "9:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "1:30pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-15",
+          "valid_through": "2027-03-06"
+        }
+      ]
+    },
+    {
+      "gym": "Eisenhower",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Eisenhower-Recreation-Center",
+      "schedule_id": "DAG9wtJpQ_Y",
+      "canva_token": "QEm_uO1HrExUnP7pMvDcaA",
+      "seasons": [
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Pickleball Intermediate/ Adv",
+                "start": "7:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:15pm"
+              },
+              {
+                "name": "Basketball Practices",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Pickleball Beg/ Intermediate",
+                "start": "7:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "5:15pm"
+              },
+              {
+                "name": "Basketball Practices",
+                "start": "5:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Full Court 18+ Basketball",
+                "start": "7:00am",
+                "end": "9:15am"
+              },
+              {
+                "name": "Pickleball 104 Registration",
+                "start": "9:30am",
+                "end": "11:30am",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "5:15pm"
+              },
+              {
+                "name": "Basketball Practices",
+                "start": "5:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Pickleball Beg/ Intermediate",
+                "start": "7:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "5:45pm"
+              },
+              {
+                "name": "Basketball Practices",
+                "start": "6:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Pickleball Intermediate/ Adv",
+                "start": "7:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Basketball Practices",
+                "start": "5:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Full Court 18+ Basketball",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "1:45pm"
+              }
+            ]
+          },
+          "valid_from": "2020-01-01"
+        }
+      ]
+    },
+    {
+      "gym": "Glenarm",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Glenarm-Recreation-Center",
+      "schedule_id": "DAG9wpikOj4",
+      "canva_token": "qSQK5M3xQBvwobadhbe9Kw",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Full Court Basketball",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "12:30pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "5:30pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-06",
+          "valid_through": "2027-01-09"
+        }
+      ]
+    },
+    {
+      "gym": "Green Valley Ranch",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Green-Valley-Ranch-Recreation-Center",
+      "schedule_id": "DAG9wqfZ_LE",
+      "canva_token": "GBxALFOe66mpYA6cTKfGng",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "7/8 Boys And Girls Basketball",
+                "start": "8:00am",
+                "end": "5:00pm",
+                "note": "Registration required. STARTS 1/11/27"
+              },
+              {
+                "name": "9/10 Boys And Girls Basketball",
+                "start": "5:00pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "13-14 Boys Basketball",
+                "start": "8:00am",
+                "end": "5:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "9/10 Boys/11/12 Girls Basketball",
+                "start": "5:00pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "11-12 Boys Basketball",
+                "start": "6:15pm",
+                "end": "7:15pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "13-14 Boys Basketball",
+                "start": "8:00am",
+                "end": "5:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "11-12 Girls Basketball",
+                "start": "8:00am",
+                "end": "5:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "11-12 Boys Basketball",
+                "start": "6:15pm",
+                "end": "7:15pm",
+                "note": "Registration required."
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "3:30pm"
+              },
+              {
+                "name": "9-10 Girls Basketball",
+                "start": "3:30pm",
+                "end": "5:45pm",
+                "note": "Registration required."
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "7/8 Boys And Girls Basketball",
+                "start": "10:15am",
+                "end": "11:15am",
+                "note": "Registration required. STARTS 1/11/27"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "11:30am",
+                "end": "12:30pm",
+                "note": "Until 1/11/27"
+              }
+            ]
+          },
+          "valid_from": "2026-08-10"
+        }
+      ]
+    },
+    {
+      "gym": "Harvey Park",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Harvey-Park-Recreation-Center",
+      "schedule_id": "DAG9w4VEPV4",
+      "canva_token": "14Aenp4gOb9fV7Cadv_rag",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "10:45am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:15pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "10:45am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:15pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "10:45am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:15pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-01",
+          "valid_through": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "gym": "Harvard Gulch",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Harvard-Gulch-Recreation-Center",
+      "schedule_id": "DAG9w1j_mQs",
+      "canva_token": "WeOr25uWYjVcErm8E1JdZQ",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "11:15am",
+                "end": "4:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Essentrics",
+                "start": "1:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:45pm",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:15pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball",
+                "start": "11:15am",
+                "end": "1:15pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "4:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Pickleball",
+                "start": "10:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:15pm",
+                "end": "5:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:15pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "3:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-07",
+          "valid_through": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "gym": "Hiawatha Davis Jr.",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Hiawatha-Davis-Jr.-Recreation-Center",
+      "schedule_id": "DAG9wwPF7jk",
+      "canva_token": "e4chb8w7VkCH7jsh7Ec6ZQ",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "8:45am"
+              },
+              {
+                "name": "Level 3 Pickleball",
+                "start": "8:45am",
+                "end": "10:30am",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:30am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:45pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:45pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "4:15pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:15pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "4:45pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "7:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "50 + Functional Fit",
+                "start": "1:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "3:45pm",
+                "end": "7:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Sports",
+                "start": "9:00am",
+                "end": "12:00pm",
+                "note": "Registration required."
+              }
+            ]
+          },
+          "valid_from": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "gym": "Johnson",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Johnson-Recreation-Center",
+      "schedule_id": "DAG9xI9Tfio",
+      "canva_token": "qOG6sWTEz-dx3A4c_QNIeg",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:15pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Zumba",
+                "start": "10:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "7:15pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "7:15pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Zumba",
+                "start": "10:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "7:15pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "4:30pm"
+              },
+              {
+                "name": "My Denver",
+                "start": "6:15pm",
+                "end": "6:45pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "12:45pm",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-15",
+          "valid_through": "2027-03-06"
+        }
+      ]
+    },
+    {
+      "gym": "La Alma",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/La-Alma-Recreation-Center",
+      "schedule_id": "DAG9xC3bPj0",
+      "canva_token": "pZVlSV2FGpobWnd8rpCz5w",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "11:30am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "11:30am",
+                "end": "1:30pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:45pm",
+                "end": "2:15pm"
+              },
+              {
+                "name": "Chsc",
+                "start": "2:15pm",
+                "end": "3:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:30pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Pickleball",
+                "start": "10:30am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:45pm",
+                "end": "2:15pm"
+              },
+              {
+                "name": "Chsc",
+                "start": "2:15pm",
+                "end": "3:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:30pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball",
+                "start": "10:30am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:45pm",
+                "end": "2:15pm"
+              },
+              {
+                "name": "Chsc",
+                "start": "2:15pm",
+                "end": "3:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:30pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Pickleball",
+                "start": "10:30am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:45pm",
+                "end": "2:15pm"
+              },
+              {
+                "name": "Chsc",
+                "start": "2:15pm",
+                "end": "3:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:30pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "11:15am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "11:30am",
+                "end": "1:30pm",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Night Moves",
+                "start": "5:00pm",
+                "end": "7:45pm",
+                "note": "2nd & 4th FRI"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Tennis",
+                "start": "10:00am",
+                "end": "1:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "1:45pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-15",
+          "valid_through": "2027-03-06"
+        }
+      ]
+    },
+    {
+      "gym": "La Familia",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/La-Familia-Recreation-Center",
+      "schedule_id": "DAG9xDGr3r0",
+      "canva_token": "8S3y_70NlX0Sdwl7zzGi3A",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:15pm",
+                "end": "4:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "50+ Functional Fit",
+                "start": "8:45am",
+                "end": "9:45am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "10:00am",
+                "end": "12:00pm",
+                "note": "50+"
+              },
+              {
+                "name": "Indoor Pickleball Class",
+                "start": "12:00pm",
+                "end": "3:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "4:15pm",
+                "end": "6:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "10:00am"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "10:15am",
+                "end": "11:15am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "5:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "50+ Functional Fit",
+                "start": "8:45am",
+                "end": "9:45am"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "10:00am",
+                "end": "12:00pm",
+                "note": "50+"
+              },
+              {
+                "name": "Indoor Pickleball Class",
+                "start": "12:00pm",
+                "end": "3:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "4:30pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Sports Basketball",
+                "start": "9:00am",
+                "end": "2:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:00pm",
+                "end": "3:45pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "gym": "Martin Luther King Jr.",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Martin-Luther-King-Jr.-Recreation-Center",
+      "schedule_id": "DAG9xPX2s_4",
+      "canva_token": "qN8QeERTvwSTPMwnGlOD7Q",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "10:30am"
+              },
+              {
+                "name": "Functional Fit",
+                "start": "10:45am",
+                "end": "11:45am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "6:55pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:30am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "10:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "50+ Gentle Yoga",
+                "start": "12:00pm",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:30am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "10:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:30am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "10:30am",
+                "end": "1:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "1:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-14",
+          "valid_through": "2027-03-06"
+        }
+      ]
+    },
+    {
+      "gym": "Montbello",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Montbello-Recreation-Center",
+      "schedule_id": "DAG9xIJan3w",
+      "canva_token": "5d2hu3kRPX1zqy8_KE4Y5g",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Sports Practice",
+                "start": "5:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "12:00pm",
+                "note": "Court 2"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Sports Practice",
+                "start": "5:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "5:30pm"
+              },
+              {
+                "name": "Youth Sports Practice",
+                "start": "5:30pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "12:00pm",
+                "note": "Court 2"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Sports Practice",
+                "start": "5:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Sports Practice",
+                "start": "5:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Sports Practice",
+                "start": "9:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "4:00pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "4:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-15",
+          "valid_through": "2027-03-06"
+        }
+      ]
+    },
+    {
+      "gym": "Montclair",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Montclair-Recreation-Center",
+      "schedule_id": "DAG9xKD02js",
+      "canva_token": "mznbEEmPa13aA4s8gvLoFg",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Drop-in Pickleball",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball Workshop",
+                "start": "9:00am",
+                "end": "10:30am",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:15pm",
+                "end": "5:30pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "10:45am"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "12:15pm",
+                "end": "2:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "5:30pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "7:00am"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "7:15am",
+                "end": "10:15am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "5:30pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "11:30am",
+                "end": "2:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "4:30pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Beginner Pickleball",
+                "start": "7:00am",
+                "end": "8:30am",
+                "note": "Registration required."
+              },
+              {
+                "name": "Pickleball Workshop",
+                "start": "2:00pm",
+                "end": "3:30pm",
+                "note": "Registration required."
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "3:30pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Full Court Basketball",
+                "start": "9:00am",
+                "end": "11:00am",
+                "note": "18+"
+              },
+              {
+                "name": "Pickleball Workshop",
+                "start": "11:30am",
+                "end": "1:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:15pm",
+                "end": "3:30pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "gym": "Rude",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Rude-Recreation-Center",
+      "schedule_id": "DAG9xHeb4V4",
+      "canva_token": "TVp0oiqxN-UlCdtK6jy4dg",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Cheerleading",
+                "start": "4:00pm",
+                "end": "6:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Full Court Pickup",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "8:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Full Court Pickup",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:00pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Full Court Pickup",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-02"
+        }
+      ]
+    },
+    {
+      "gym": "Scheitler",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Scheitler-Recreation-Center",
+      "schedule_id": "DAG9xM_4mJc",
+      "canva_token": "Qn88AZw6xUobIjX45U_Eyw",
+      "seasons": [
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "4:30pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "7:30am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "7:30am",
+                "end": "10:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "4:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "4:30pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "4:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "4:00pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Full Court Basketball",
+                "start": "9:00am",
+                "end": "11:00am",
+                "note": "18+"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-04",
+          "valid_through": "2027-01-10"
+        }
+      ]
+    },
+    {
+      "gym": "Southwest",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Southwest-Recreation-Center",
+      "schedule_id": "DAG9xD4yBNA",
+      "canva_token": "Eyns_clH0kHeu0lnBYU_8A",
+      "seasons": [
+        {
+          "label": "Fall 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "7:45pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Functional Fit",
+                "start": "12:30pm",
+                "end": "1:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:45pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Pickleball",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "1:45pm"
+              }
+            ]
+          },
+          "valid_from": "2026-11-09",
+          "valid_through": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "gym": "St. Charles",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/St.-Charles-Recreation-Center",
+      "schedule_id": "DAG9xHKkKuY",
+      "canva_token": "uVhPq2eTnC936mV6uUSCKw",
+      "seasons": [
+        {
+          "label": "Winter 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:45pm",
+                "end": "7:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:45pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "6:00pm",
+                "end": "7:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "7:45pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "12:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "5:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball Level 1",
+                "start": "10:00am",
+                "end": "11:30am",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:30am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Pickleball Level 3",
+                "start": "12:00pm",
+                "end": "1:30pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Youth Sports",
+                "start": "3:45pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Adult Sports",
+                "start": "5:30pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Adult Sports",
+                "start": "6:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:30pm"
+              },
+              {
+                "name": "Drop-in Pickleball",
+                "start": "12:30pm",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:30pm",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:45pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Adult Sports",
+                "start": "5:45pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Adult Sports",
+                "start": "6:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "4:45pm"
+              },
+              {
+                "name": "Youth Basketball",
+                "start": "4:45pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Youth Gymnastics",
+                "start": "10:00am",
+                "end": "1:15pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Tennis Program",
+                "start": "10:00am",
+                "end": "2:00pm",
+                "note": "Registration required."
+              }
+            ]
+          },
+          "valid_from": "2026-11-24"
+        }
+      ]
+    },
+    {
+      "gym": "Swansea",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Swansea-Recreation-Center",
+      "schedule_id": "DAG9xNzRwK4",
+      "canva_token": "59aN-4NiknfxyP2cIA0LQQ",
+      "seasons": [
+        {
+          "label": "Summer 2026",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "1:00pm",
+                "end": "3:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Summer Rec Kids",
+                "start": "10:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Zumba",
+                "start": "12:00pm",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "1:00pm",
+                "end": "3:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Summer Rec Kids",
+                "start": "10:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "12:00pm",
+                "end": "8:00pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "1:00pm",
+                "end": "3:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "7:00pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "10:00am",
+                "end": "2:00pm"
+              }
+            ]
+          },
+          "valid_from": "2026-02-19"
+        }
+      ]
+    },
+    {
+      "gym": "Twentieth Street",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Twentieth-Street-Recreation-Center",
+      "schedule_id": "DAG9xOxa2Ho",
+      "canva_token": "zSrpFf6JuZ5hCaNNi2zvPQ",
+      "seasons": [
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:30am",
+                "end": "5:00pm"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "5:00pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:30am",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "5:00pm",
+                "end": "7:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "7:00pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "Pickleball",
+                "start": "7:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "9:00am",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "5:00pm",
+                "end": "5:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:30am",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Full Court Basketball",
+                "start": "5:00pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Pickleball",
+                "start": "7:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "50+ Basketball",
+                "start": "11:00am",
+                "end": "1:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:00pm",
+                "end": "6:45pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Full Court Basketball",
+                "start": "9:00am",
+                "end": "11:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "12:45pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-01",
+          "valid_through": "2027-03-13"
+        }
+      ]
+    },
+    {
+      "gym": "Washington Park",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Washington-Park-Recreation-Center",
+      "schedule_id": "DAG9xGcYhA4",
+      "canva_token": "dgAmc5DVLyIsyJ_eiKvXuA",
+      "seasons": [
+        {
+          "label": "Gymnasium",
+          "days": {
+            "Monday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:45am"
+              },
+              {
+                "name": "Zumba",
+                "start": "9:00am",
+                "end": "10:00am"
+              },
+              {
+                "name": "Essentrics",
+                "start": "10:15am",
+                "end": "11:15am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "11:30am",
+                "end": "2:30pm"
+              },
+              {
+                "name": "Vinyasa Yoga",
+                "start": "2:45pm",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "4:00pm",
+                "end": "5:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "5:15pm",
+                "end": "5:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "6:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:15pm",
+                "end": "8:45pm"
+              }
+            ],
+            "Tuesday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "7:45am"
+              },
+              {
+                "name": "Vinyasa Yoga",
+                "start": "8:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "9:15am",
+                "end": "10:30am"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "11:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Aoa Tech Help",
+                "start": "12:00pm",
+                "end": "1:30pm",
+                "note": "Multipurpose Room"
+              },
+              {
+                "name": "Cardio Dance",
+                "start": "12:15pm",
+                "end": "1:15pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "4:00pm",
+                "end": "6:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "6:15pm",
+                "end": "8:45pm"
+              }
+            ],
+            "Wednesday": [
+              {
+                "name": "15+ Full Court Basketball",
+                "start": "6:00am",
+                "end": "8:15am"
+              },
+              {
+                "name": "Yoga 1",
+                "start": "8:30am",
+                "end": "9:30am"
+              },
+              {
+                "name": "Dpl Storytime",
+                "start": "9:45am",
+                "end": "10:45am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "11:00am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Pickleball",
+                "start": "12:00pm",
+                "end": "3:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:00pm",
+                "end": "4:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "3:15pm",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "4:00pm",
+                "end": "5:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "5:00pm",
+                "end": "7:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "5:15pm",
+                "end": "6:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "7:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:00pm",
+                "end": "11:45pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:15pm",
+                "end": "8:45pm"
+              }
+            ],
+            "Thursday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "6:15am"
+              },
+              {
+                "name": "Outdoor Run Lab",
+                "start": "6:15am",
+                "end": "7:15am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "7:15am",
+                "end": "7:45am"
+              },
+              {
+                "name": "Vinyasa Yoga",
+                "start": "8:00am",
+                "end": "9:00am"
+              },
+              {
+                "name": "50+ Functional Fit",
+                "start": "9:30am",
+                "end": "10:30am"
+              },
+              {
+                "name": "Tai Chi",
+                "start": "10:45am",
+                "end": "12:00pm"
+              },
+              {
+                "name": "Pickleball Clinic",
+                "start": "12:30pm",
+                "end": "2:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "5:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "6:00pm",
+                "end": "8:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Open Gym",
+                "start": "8:15pm",
+                "end": "8:45pm"
+              }
+            ],
+            "Friday": [
+              {
+                "name": "Open Gym",
+                "start": "6:00am",
+                "end": "8:15am"
+              },
+              {
+                "name": "Pickleball",
+                "start": "8:30am",
+                "end": "11:15am"
+              },
+              {
+                "name": "Zumba",
+                "start": "11:45am",
+                "end": "12:45pm"
+              },
+              {
+                "name": "Total Body Conditioning",
+                "start": "1:00pm",
+                "end": "2:00pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "2:15pm",
+                "end": "3:45pm"
+              },
+              {
+                "name": "Youth Sports Basketball",
+                "start": "4:00pm",
+                "end": "5:00pm",
+                "note": "Registration required."
+              },
+              {
+                "name": "Pickleball",
+                "start": "5:45pm",
+                "end": "7:45pm"
+              }
+            ],
+            "Saturday": [
+              {
+                "name": "Open Gym",
+                "start": "8:00am",
+                "end": "8:45am"
+              },
+              {
+                "name": "Vinyasa Yoga",
+                "start": "9:00am",
+                "end": "10:00am"
+              },
+              {
+                "name": "Open Gym",
+                "start": "10:15am",
+                "end": "2:00pm"
+              },
+              {
+                "name": "15+ Full Court Basketball",
+                "start": "2:15pm",
+                "end": "3:45pm"
+              }
+            ],
+            "Sunday": [
+              {
+                "name": "Pickleball",
+                "start": "11:00am",
+                "end": "1:15pm"
+              },
+              {
+                "name": "Open Gym",
+                "start": "1:30pm",
+                "end": "3:45pm"
+              }
+            ]
+          },
+          "valid_from": "2026-12-06",
+          "valid_through": "2027-01-09"
+        }
+      ]
+    }
+  ]
+}

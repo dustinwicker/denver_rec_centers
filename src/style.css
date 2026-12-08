@@ -596,6 +596,12 @@
 .day-column.has-pools{
   min-width:280px;
 }
+.day-column.has-gym{
+  min-width:270px;
+}
+.day-column.has-gym.has-pools{
+  min-width:420px;
+}
 .pool-stale-banner{
   flex:0 0 auto;
   margin:0 4px 8px;
@@ -617,6 +623,34 @@
   width:148px;
   flex-shrink:0;
   border-left:1px solid rgba(0,0,0,0.08);
+}
+.gym-rail{
+  position:relative;
+  width:124px;
+  flex-shrink:0;
+  border-left:1px solid rgba(0,0,0,0.08);
+}
+.gym-rail::before{
+  content:"Gym";
+  position:absolute;
+  top:2px;
+  left:4px;
+  z-index:2;
+  padding:0 4px;
+  border-radius:3px;
+  background:var(--card);
+  color:#92400e;
+  font-size:9px;
+  font-weight:700;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+}
+:root.dark .gym-rail::before{
+  color:#fdba74;
+}
+.gym-lane{
+  position:relative;
+  height:100%;
 }
 .pool-lane{
   position:relative;
@@ -660,6 +694,16 @@
 .event.pool-event.pool-lap{ background:#075985; }
 .event.pool-event.pool-leisure{ background:#0f766e; }
 .event.pool-event:hover{ transform:none; z-index:4; }
+.event.gym-event{
+  left:2px;
+  right:2px;
+  padding:3px 4px;
+  background:#92400e;
+  box-shadow:none;
+  z-index:1;
+}
+.event.gym-event:hover{ transform:none; z-index:4; }
+:root.dark .event.gym-event{ background:#9a3412; }
   
 /* Event blocks */
 .event{
