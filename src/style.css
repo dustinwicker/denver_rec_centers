@@ -427,12 +427,51 @@
   background:#1e293b;
 }
 
-/* Search group with inline checkbox */
+/* Search sits beside the class filter and keeps its width. */
 .search-group{
   flex-direction:row !important;
-  align-items:center !important;
+  align-items:flex-end !important;
   gap:8px !important;
   flex:1 1 320px;
+  min-width:280px;
+}
+.gym-toggle-group,
+.hides-group{
+  justify-content:flex-end;
+}
+.hides-group{
+  flex-direction:row;
+  align-items:center;
+  gap:12px;
+  padding-bottom:4px;
+}
+.filter-group .section-toggle{
+  min-height:28px;
+  padding:5px 12px;
+  border-radius:5px;
+  border:1px solid #dfe7f2;
+  background:#f7f9fc;
+  color:#334155;
+  font-size:12px;
+  font-weight:700;
+  cursor:pointer;
+}
+.filter-group .section-toggle.is-on,
+.filter-group .section-toggle.is-on:hover{
+  background:#92400e;
+  border-color:#92400e;
+  color:#fff;
+}
+:root.dark .filter-group .section-toggle{
+  background:#1e293b;
+  border-color:#334155;
+  color:#e2e8f0;
+}
+:root.dark .filter-group .section-toggle.is-on,
+:root.dark .filter-group .section-toggle.is-on:hover{
+  background:#9a3412;
+  border-color:#9a3412;
+  color:#fff;
 }
 .search-field{
   position:relative;
@@ -629,24 +668,6 @@
   width:124px;
   flex-shrink:0;
   border-left:1px solid rgba(0,0,0,0.08);
-}
-.gym-rail::before{
-  content:"Gym";
-  position:absolute;
-  top:2px;
-  left:4px;
-  z-index:2;
-  padding:0 4px;
-  border-radius:3px;
-  background:var(--card);
-  color:#92400e;
-  font-size:9px;
-  font-weight:700;
-  letter-spacing:0.04em;
-  text-transform:uppercase;
-}
-:root.dark .gym-rail::before{
-  color:#fdba74;
 }
 .gym-lane{
   position:relative;

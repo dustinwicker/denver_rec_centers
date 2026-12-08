@@ -1472,10 +1472,15 @@
     const hideNonClassesCheckbox = qs('#hide-non-classes');
     const showLapPoolCheckbox = qs('#show-lap-pool');
     const showLeisurePoolCheckbox = qs('#show-leisure-pool');
-    const showGymnasiumCheckbox = qs('#show-gymnasium');
+    const showGymnasiumButton = qs('#show-gymnasium');
     if (showLapPoolCheckbox) showLapPoolCheckbox.checked = showLapPool;
     if (showLeisurePoolCheckbox) showLeisurePoolCheckbox.checked = showLeisurePool;
-    if (showGymnasiumCheckbox) showGymnasiumCheckbox.checked = showGymnasium;
+    const syncGymnasiumButton = () => {
+      if (!showGymnasiumButton) return;
+      showGymnasiumButton.classList.toggle('is-on', showGymnasium);
+      showGymnasiumButton.setAttribute('aria-pressed', showGymnasium ? 'true' : 'false');
+    };
+    syncGymnasiumButton();
 
     // Setup gym dropdown (no limit now since we use distance sorting)
     setupDropdown('gym', allGyms, Infinity);
@@ -1518,10 +1523,11 @@
         applyFilters();
       });
     }
-    if (showGymnasiumCheckbox) {
-      showGymnasiumCheckbox.addEventListener('change', () => {
-        showGymnasium = showGymnasiumCheckbox.checked;
+    if (showGymnasiumButton) {
+      showGymnasiumButton.addEventListener('click', () => {
+        showGymnasium = !showGymnasium;
         localStorage.setItem('swimcal_gymnasium', showGymnasium ? '1' : '0');
+        syncGymnasiumButton();
         applyFilters();
       });
     }

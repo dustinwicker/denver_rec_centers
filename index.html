@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="favicon-180.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png" />
-  <link rel="stylesheet" href="src/style.css?v=45" />
+  <link rel="stylesheet" href="src/style.css?v=46" />
 </head>
 <body>
   <header class="topbar">
@@ -79,14 +79,9 @@
           <input id="search-text" placeholder="Search..." autocomplete="off" aria-label="Search filter" />
           <button id="reset-search" type="button" class="filter-clear" hidden aria-label="Clear search">&times;</button>
         </div>
-        <label class="hide-cancelled-label">
-          <input type="checkbox" id="hide-cancelled" checked />
-          Hide cancelled classes
-        </label>
-        <label class="hide-cancelled-label">
-          <input type="checkbox" id="hide-non-classes" checked />
-          Hide non-classes (Pool Closed, Gym Closed)
-        </label>
+      </div>
+      <div class="filter-group gym-toggle-group">
+        <button type="button" id="show-gymnasium" class="section-toggle is-on" aria-pressed="true">Gymnasium</button>
       </div>
       <div class="filter-group pool-filter-group">
         <label>Pools:</label>
@@ -101,14 +96,15 @@
           </label>
         </div>
       </div>
-      <div class="filter-group pool-filter-group">
-        <label>Gymnasium:</label>
-        <div class="pool-toggles">
-          <label class="pool-toggle">
-            <input type="checkbox" id="show-gymnasium" checked />
-            Open gym
-          </label>
-        </div>
+      <div class="filter-group hides-group">
+        <label class="hide-cancelled-label">
+          <input type="checkbox" id="hide-cancelled" checked />
+          Hide cancelled classes
+        </label>
+        <label class="hide-cancelled-label">
+          <input type="checkbox" id="hide-non-classes" checked />
+          Hide non-classes (Pool Closed, Gym Closed)
+        </label>
       </div>
     </div>
     <div class="status-bar">
@@ -123,6 +119,6 @@
   </footer>
 
   <script src="src/geolocation.js?v=3"></script>
-  <script src="src/script.js?v=62" defer></script>
+  <script src="src/script.js?v=63" defer></script>
 </body>
 </html>
