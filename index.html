@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="icon" type="image/png" sizes="180x180" href="favicon-180.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png" />
-  <link rel="stylesheet" href="src/style.css?v=46" />
+  <link rel="stylesheet" href="src/style.css?v=48" />
 </head>
 <body>
   <header class="topbar">
@@ -86,14 +86,8 @@
       <div class="filter-group pool-filter-group">
         <label>Pools:</label>
         <div class="pool-toggles">
-          <label class="pool-toggle">
-            <input type="checkbox" id="show-lap-pool" checked />
-            Lap pool
-          </label>
-          <label class="pool-toggle">
-            <input type="checkbox" id="show-leisure-pool" checked />
-            Leisure pool
-          </label>
+          <button type="button" id="show-lap-pool" class="section-toggle pool-lap-toggle is-on" aria-pressed="true">Lap pool</button>
+          <button type="button" id="show-leisure-pool" class="section-toggle pool-leisure-toggle is-on" aria-pressed="true">Leisure pool</button>
         </div>
       </div>
       <div class="filter-group hides-group">
@@ -119,6 +113,6 @@
   </footer>
 
   <script src="src/geolocation.js?v=3"></script>
-  <script src="src/script.js?v=63" defer></script>
+  <script src="src/script.js?v=65" defer></script>
 </body>
 </html>

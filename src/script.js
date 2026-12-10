@@ -1470,17 +1470,17 @@
     const resetSearchBtn = qs('#reset-search');
     const hideCancelledCheckbox = qs('#hide-cancelled');
     const hideNonClassesCheckbox = qs('#hide-non-classes');
-    const showLapPoolCheckbox = qs('#show-lap-pool');
-    const showLeisurePoolCheckbox = qs('#show-leisure-pool');
+    const showLapPoolButton = qs('#show-lap-pool');
+    const showLeisurePoolButton = qs('#show-leisure-pool');
     const showGymnasiumButton = qs('#show-gymnasium');
-    if (showLapPoolCheckbox) showLapPoolCheckbox.checked = showLapPool;
-    if (showLeisurePoolCheckbox) showLeisurePoolCheckbox.checked = showLeisurePool;
-    const syncGymnasiumButton = () => {
-      if (!showGymnasiumButton) return;
-      showGymnasiumButton.classList.toggle('is-on', showGymnasium);
-      showGymnasiumButton.setAttribute('aria-pressed', showGymnasium ? 'true' : 'false');
+    const syncSectionButton = (button, on) => {
+      if (!button) return;
+      button.classList.toggle('is-on', on);
+      button.setAttribute('aria-pressed', on ? 'true' : 'false');
     };
-    syncGymnasiumButton();
+    syncSectionButton(showLapPoolButton, showLapPool);
+    syncSectionButton(showLeisurePoolButton, showLeisurePool);
+    syncSectionButton(showGymnasiumButton, showGymnasium);
 
     // Setup gym dropdown (no limit now since we use distance sorting)
     setupDropdown('gym', allGyms, Infinity);
@@ -1509,17 +1509,19 @@
       applyFilters();
     });
 
-    if (showLapPoolCheckbox) {
-      showLapPoolCheckbox.addEventListener('change', () => {
-        showLapPool = showLapPoolCheckbox.checked;
+    if (showLapPoolButton) {
+      showLapPoolButton.addEventListener('click', () => {
+        showLapPool = !showLapPool;
         localStorage.setItem('swimcal_pool_lap', showLapPool ? '1' : '0');
+        syncSectionButton(showLapPoolButton, showLapPool);
         applyFilters();
       });
     }
-    if (showLeisurePoolCheckbox) {
-      showLeisurePoolCheckbox.addEventListener('change', () => {
-        showLeisurePool = showLeisurePoolCheckbox.checked;
+    if (showLeisurePoolButton) {
+      showLeisurePoolButton.addEventListener('click', () => {
+        showLeisurePool = !showLeisurePool;
         localStorage.setItem('swimcal_pool_leisure', showLeisurePool ? '1' : '0');
+        syncSectionButton(showLeisurePoolButton, showLeisurePool);
         applyFilters();
       });
     }
@@ -1527,7 +1529,7 @@
       showGymnasiumButton.addEventListener('click', () => {
         showGymnasium = !showGymnasium;
         localStorage.setItem('swimcal_gymnasium', showGymnasium ? '1' : '0');
-        syncGymnasiumButton();
+        syncSectionButton(showGymnasiumButton, showGymnasium);
         applyFilters();
       });
     }

@@ -221,7 +221,7 @@
   gap:3px;
 }
 .filter-group label{
-  font-size:11px;
+  font-size:12px;
   font-weight:600;
   color:var(--muted);
 }
@@ -230,14 +230,14 @@
   padding:5px 8px;
   border-radius:5px;
   border:1px solid #dfe7f2;
-  font-size:12px;
+  font-size:13px;
 }
 .filter-group input{
   min-width:100px;
   padding:5px 8px;
   border-radius:5px;
   border:1px solid #dfe7f2;
-  font-size:12px;
+  font-size:13px;
 }
 .filter-group button{
   padding:5px 10px;
@@ -245,7 +245,7 @@
   border:1px solid #dfe7f2;
   background:#f7f9fc;
   cursor:pointer;
-  font-size:11px;
+  font-size:12px;
 }
 .filter-group button:hover{
   background:#e9eef5;
@@ -263,7 +263,7 @@
 }
 .time-group span{
   color:var(--muted);
-  font-size:12px;
+  font-size:13px;
 }
 
 /* Dropdown multi-select */
@@ -297,7 +297,7 @@
   border:1px solid #dfe7f2;
   background:white;
   cursor:pointer;
-  font-size:12px;
+  font-size:13px;
   text-align:left;
   display:flex;
   justify-content:space-between;
@@ -452,7 +452,7 @@
   border:1px solid #dfe7f2;
   background:#f7f9fc;
   color:#334155;
-  font-size:12px;
+  font-size:13px;
   font-weight:700;
   cursor:pointer;
 }
@@ -473,6 +473,22 @@
   border-color:#9a3412;
   color:#fff;
 }
+.filter-group .section-toggle.pool-lap-toggle.is-on,
+.filter-group .section-toggle.pool-lap-toggle.is-on:hover,
+:root.dark .filter-group .section-toggle.pool-lap-toggle.is-on,
+:root.dark .filter-group .section-toggle.pool-lap-toggle.is-on:hover{
+  background:#075985;
+  border-color:#075985;
+  color:#fff;
+}
+.filter-group .section-toggle.pool-leisure-toggle.is-on,
+.filter-group .section-toggle.pool-leisure-toggle.is-on:hover,
+:root.dark .filter-group .section-toggle.pool-leisure-toggle.is-on,
+:root.dark .filter-group .section-toggle.pool-leisure-toggle.is-on:hover{
+  background:#0f766e;
+  border-color:#0f766e;
+  color:#fff;
+}
 .search-field{
   position:relative;
   display:flex;
@@ -488,12 +504,12 @@
   position:absolute;
   right:4px;
 }
-.hide-cancelled-label{
+.filter-group .hide-cancelled-label{
   display:inline-flex;
   align-items:center;
   gap:0;
   cursor:pointer;
-  font-size:11px;
+  font-size:12px;
   color:var(--muted);
   white-space:nowrap;
   margin-left:0;
@@ -510,7 +526,7 @@
 }
 
 .status-bar{
-  font-size:12px;
+  font-size:13px;
   color:var(--muted);
 }
   
@@ -688,23 +704,6 @@
   align-items:center;
   min-height:28px;
 }
-.pool-toggle{
-  display:inline-flex;
-  align-items:center;
-  gap:5px;
-  font-size:12px;
-  font-weight:600;
-  color:var(--muted);
-  cursor:pointer;
-  white-space:nowrap;
-}
-.pool-toggle input{
-  width:14px;
-  height:14px;
-  margin:0;
-  accent-color:#0369a1;
-  cursor:pointer;
-}
 .event.pool-event{
   left:2px;
   right:2px;
@@ -733,17 +732,17 @@
   border-radius:6px;
   padding:4px 6px;
   color:white;
-  font-size:12px;
+  font-size:13px;
   box-shadow: 0 4px 12px rgba(10,20,40,0.12);
   display:flex; flex-direction:column; gap:1px;
   overflow:hidden;
   border:1px solid rgba(255,255,255,0.2);
   box-sizing:border-box;
 }
-.event .title{font-weight:700; font-size:11px; line-height:1.2; word-wrap:break-word}
-.event .meta{font-size:10px; opacity:0.9}
-.event .studio{font-size:9px; opacity:0.85}
-.event .category{font-size:9px; opacity:0.8; font-style:italic}
+.event .title{font-weight:700; font-size:12px; line-height:1.2; word-wrap:break-word}
+.event .meta{font-size:11px; opacity:0.9}
+.event .studio{font-size:10px; opacity:0.85}
+.event .category{font-size:10px; opacity:0.8; font-style:italic}
 .event:hover{
   z-index:10;
   box-shadow: 0 8px 24px rgba(10,20,40,0.25);
@@ -1315,12 +1314,12 @@
       min-width:120px;
     }
     .filter-group label{
-      font-size:10px;
+      font-size:11px;
     }
     .filter-group select,
     .filter-group input,
     .dropdown-toggle{
-      font-size:11px;
+      font-size:12px;
       padding:4px 6px;
       min-width:unset;
       width:100%;
@@ -1337,8 +1336,8 @@
       min-width:160px !important;
       width:100%;
     }
-    .hide-cancelled-label{
-      font-size:10px;
+    .filter-group .hide-cancelled-label{
+      font-size:11px;
     }
     
     /* Calendar adjustments for mobile */
@@ -1367,13 +1366,13 @@
     }
     .event{
       padding:3px 4px;
-      font-size:10px;
+      font-size:11px;
     }
     .event .title{
-      font-size:10px;
+      font-size:11px;
     }
     .event .meta{
-      font-size:9px;
+      font-size:10px;
     }
     .event-actions{
       gap:2px;
