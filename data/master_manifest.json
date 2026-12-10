@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T02:50:47.824223Z",
+  "generated": "2026-12-10T03:59:00.652356Z",
   "weeks": [
     {
       "file": "manifest_2025_11_30_to_2025_12_06.json",
@@ -1439,7 +1439,7 @@
       "week_end": "2026-12-12",
       "display_range": "December 6 - December 12, 2026",
       "day_count": 7,
-      "event_count": 597
+      "event_count": 601
     },
     {
       "file": "manifest_2026_12_13_to_2026_12_19.json",
@@ -1447,7 +1447,7 @@
       "week_end": "2026-12-19",
       "display_range": "December 13 - December 19, 2026",
       "day_count": 7,
-      "event_count": 589
+      "event_count": 593
     },
     {
       "file": "manifest_2026_12_20_to_2026_12_26.json",
@@ -1455,7 +1455,7 @@
       "week_end": "2026-12-26",
       "display_range": "December 20 - December 26, 2026",
       "day_count": 7,
-      "event_count": 186
+      "event_count": 188
     },
     {
       "file": "manifest_2026_12_27_to_2027_01_02.json",

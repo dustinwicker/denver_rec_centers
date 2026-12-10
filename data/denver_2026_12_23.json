@@ -289,6 +289,21 @@
       "description": "Zumba\u00ae combines high energy, captivating music with Latin inspired moves that will leave you asking for more. Zumba\u00ae is a \"feel good\" total workout, mixing low and high intensity moves for an interval style, calorie burning dance fitness party! All levels welcome."
     },
     {
+      "start_time": "12:00pm",
+      "end_time": "1:00pm",
+      "class_name": "50+ Gentle Yoga",
+      "studio": "Arts & Crafts (MPR B)",
+      "instructor": "",
+      "location": "Martin Luther King Jr.",
+      "category": "AOA",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aoa-50-gentle-yoga-martin-luther-king-jr/114023",
+      "description": "Active Older Adult 50+ approved class. This gentle yoga class takes place while seated or standing and focuses on the use of breath to stretch the body and challenge coordination. All while building strength using isometric movements and holds. Chair available for support."
+    },
+    {
       "start_time": "11:00am",
       "end_time": "2:00pm",
       "class_name": "Club: Mah Jong",

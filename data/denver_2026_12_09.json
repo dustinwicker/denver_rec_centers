@@ -1111,7 +1111,7 @@
       "class_full": false,
       "join_waitlist": false,
       "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aoa-tai-chi-intermediate-advanced-highland/100553",
-      "description": "This class is a fusion of Tai Chi and Qi Gong. It\u2019s all about balance, breathing and meditation. The combination promotes beneficial elements of both practices."
+      "description": "Often called moving meditation, this is a graceful form of exercise that helps reduce stress and improve overall health through stretching and gentle movement."
     },
     {
       "start_time": "1:30pm",
@@ -1172,6 +1172,21 @@
       "join_waitlist": false,
       "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/ys-boys-basketball-13-14-la-familia/105512",
       "description": "The age calculation date for 2026-27 winter basketball is January 17, 2027. Please register your child for basketball based on their age as of January 17, 2027. Contact your Recreation Center with any questions. This recreational team/league emphasizes teamwork, skill development, sportsmanship and camaraderie in a fun environment. Teams participate in regional leagues, followed by a tiered citywide tournament based on league results. Teams practice twice per week Dec. 7-19 and Jan. 4-9. No practices will be held Dec. 21 - Jan. 2. Teams have one practice and one game per week Jan. 11 - Feb. 20. February 22-27 will be a practice only / make-up game week. A single-elimination postseason tournament will be played March 1-13. Practice days are determined by recreation centers. Games will be played on Wednesdays, typically between 6:00 PM and 9:00 PM, at varying locations. Additional tournament games may be played on Saturdays, March 6 & 13. Game schedules will be available at www.denveryouthsports.org. Holiday Conflicts: Christmas Eve, Christmas Day, New Year's Eve, New Year's Day, Martin Luther King Jr. Day, and Presidents' Day typically occur during the Winter season. No practices or games will be scheduled for the weeks containing Christmas and New Year's. Practices scheduled for Martin Luther King Jr. Day and Presidents' Day may be rescheduled at the coach/recreation center's discretion."
+    },
+    {
+      "start_time": "12:00pm",
+      "end_time": "1:00pm",
+      "class_name": "50+ Gentle Yoga",
+      "studio": "Arts & Crafts (MPR B)",
+      "instructor": "",
+      "location": "Martin Luther King Jr.",
+      "category": "AOA",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aoa-50-gentle-yoga-martin-luther-king-jr/114023",
+      "description": "Active Older Adult 50+ approved class. This gentle yoga class takes place while seated or standing and focuses on the use of breath to stretch the body and challenge coordination. All while building strength using isometric movements and holds. Chair available for support."
     },
     {
       "start_time": "6:00pm",

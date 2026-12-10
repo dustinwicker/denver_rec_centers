@@ -754,6 +754,21 @@
       "description": "Active Older Adult 50+ approved class. Build strength and flexibility through exercises designed to increase range of motion and strength. This class is adaptable to all fitness levels and will use hand held weights, resistance tubing, and rubber balls. A chair is used for seated exercises and support."
     },
     {
+      "start_time": "11:45am",
+      "end_time": "12:45pm",
+      "class_name": "50+ Gentle Yoga",
+      "studio": "Multi-Purpose",
+      "instructor": "",
+      "location": "Eisenhower",
+      "category": "AOA",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aoa-50-gentle-yoga-eisenhower/114022",
+      "description": "Active Older Adult 50+ approved class. This gentle yoga class takes place while seated or standing and focuses on the use of breath to stretch the body and challenge coordination. All while building strength using isometric movements and holds. Chair available for support."
+    },
+    {
       "start_time": "10:00am",
       "end_time": "12:00pm",
       "class_name": "Club: Rook",

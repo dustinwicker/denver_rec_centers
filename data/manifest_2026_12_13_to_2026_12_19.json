@@ -2,7 +2,7 @@
   "week_start": "2026-12-13",
   "week_end": "2026-12-19",
   "display_range": "December 13 - December 19, 2026",
-  "last_scraped": "2026-12-08T02:50:47.820990Z",
+  "last_scraped": "2026-12-10T03:59:00.647304Z",
   "source": "activenet",
   "days": [
     {
@@ -16,7 +16,7 @@
       "date": "2026-12-14",
       "day_name": "Monday",
       "display_date": "Monday, December 14, 2026",
-      "event_count": 127,
+      "event_count": 128,
       "file": "denver_2026_12_14.json"
     },
     {
@@ -30,7 +30,7 @@
       "date": "2026-12-16",
       "day_name": "Wednesday",
       "display_date": "Wednesday, December 16, 2026",
-      "event_count": 111,
+      "event_count": 112,
       "file": "denver_2026_12_16.json"
     },
     {
@@ -44,7 +44,7 @@
       "date": "2026-12-18",
       "day_name": "Friday",
       "display_date": "Friday, December 18, 2026",
-      "event_count": 70,
+      "event_count": 72,
       "file": "denver_2026_12_18.json"
     },
     {
