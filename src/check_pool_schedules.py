@@ -99,19 +99,31 @@ def targets_for(schedule, today):
     return due
 
 
+def _season_hours(season):
+    return {key: value for key, value in season.items() if key != "poster_fingerprint"}
+
+
 def apply_poster(center, schedule, pages, link):
     incoming = seasons_from_pages(pages)
     digest = fingerprint(pages)
+    stored_seasons = existing_seasons(center, schedule)
     if digest and digest == center.get("poster_fingerprint") and not incoming:
         return False, "Same poster text is still up."
     if digest and digest == center.get("poster_fingerprint") and incoming:
         same_windows = {(season.get("valid_from"), season.get("valid_through")) for season in incoming}
-        stored = {(season.get("valid_from"), season.get("valid_through")) for season in existing_seasons(center, schedule)}
+        stored = {(season.get("valid_from"), season.get("valid_through")) for season in stored_seasons}
         if same_windows <= stored:
             return False, "Same poster text is still up."
     if not incoming:
         return False, "Poster text changed, but it has no dated schedule grid yet."
-    seasons = existing_seasons(center, schedule)
+    # Canva text can change without the hours changing. Replacing the season
+    # anyway appended a duplicate window on every daily check.
+    if all(
+        any(_season_hours(stored) == _season_hours(season) for stored in stored_seasons)
+        for season in incoming
+    ):
+        return False, "Same poster text is still up."
+    seasons = stored_seasons
     for season in incoming:
         season["poster_fingerprint"] = digest
         seasons = merge_seasons(seasons, season)
@@ -183,7 +195,12 @@ def check(today, fetch=fetch_html, write=True):
     if write:
         if pending:
             payload = {"checked": today.isoformat(), "centers": pending}
-            if not PENDING_PATH.exists() or json.loads(PENDING_PATH.read_text()) != payload:
+            previous_centers = None
+            if PENDING_PATH.exists():
+                previous_centers = json.loads(PENDING_PATH.read_text(encoding="utf-8")).get("centers")
+            # The checked date changes every morning. Rewrite only when the
+            # list of posters waiting on a grid actually changes.
+            if previous_centers != payload["centers"]:
                 PENDING_PATH.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
         elif PENDING_PATH.exists():
             PENDING_PATH.unlink()

@@ -72,20 +72,19 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git fetch origin main
-          stash_paths=()
-          if [ -f data/pool_schedules.json ]; then
-            stash_paths+=(data/pool_schedules.json)
-          fi
+          # Copy the checker output aside. git stash push rejects
+          # pool_schedule_pending.json the first day it appears, because that
+          # file is not tracked yet, and the whole update was discarded.
+          saved=$(mktemp -d)
+          cp data/pool_schedules.json "$saved/pool_schedules.json"
           if [ -f data/pool_schedule_pending.json ]; then
-            stash_paths+=(data/pool_schedule_pending.json)
-          fi
-          if [ ${#stash_paths[@]} -gt 0 ]; then
-            git stash push -- "${stash_paths[@]}"
+            cp data/pool_schedule_pending.json "$saved/pool_schedule_pending.json"
           fi
           git reset --hard origin/main
-          git stash pop
+          cp "$saved/pool_schedules.json" data/pool_schedules.json
           git add data/pool_schedules.json
-          if [ -f data/pool_schedule_pending.json ]; then
+          if [ -f "$saved/pool_schedule_pending.json" ]; then
+            cp "$saved/pool_schedule_pending.json" data/pool_schedule_pending.json
             git add data/pool_schedule_pending.json
           elif git ls-files --error-unmatch data/pool_schedule_pending.json >/dev/null 2>&1; then
             git rm -f data/pool_schedule_pending.json

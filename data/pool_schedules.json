@@ -1575,7 +1575,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Central-Park-Recreation-Center",
       "schedule_id": "DAG98XxNrVQ",
       "canva_token": "Km5k8DWW3lOPbBUC_9Z2HQ",
-      "poster_fingerprint": "28e400519b21e68b",
+      "poster_fingerprint": "f86bcbe928479635",
       "seasons": [
         {
           "label": "Fall 2026 LAP POOL SCHEDULE 9/13-11/14",
@@ -1983,12 +1983,6 @@
                     "kind": "program"
                   },
                   {
-                    "name": "Aqua Aerobics",
-                    "start": "9:00am",
-                    "end": "10:00am",
-                    "kind": "program"
-                  },
-                  {
                     "name": "Open Swim",
                     "start": "10:30am",
                     "end": "3:30pm"
@@ -2011,7 +2005,7 @@
             }
           ],
           "valid_through": "2026-12-05",
-          "poster_fingerprint": "28e400519b21e68b"
+          "poster_fingerprint": "f86bcbe928479635"
         }
       ]
     },
@@ -4493,7 +4487,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Rude-Recreation-Center",
       "schedule_id": "DAG98pRxQmg",
       "canva_token": "1huHwUgduMb_o8seja_t2Q",
-      "poster_fingerprint": "65bc2ed272993991",
+      "poster_fingerprint": "9c61adb82c9608b4",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -4862,7 +4856,186 @@
               }
             }
           ],
-          "dates_printed": false
+          "dates_printed": true,
+          "valid_through": "2026-12-07"
+        },
+        {
+          "label": "Schedule subject to change.",
+          "valid_from": "2026-12-08",
+          "revised": "2026-12-08",
+          "dates_printed": false,
+          "pools": [
+            {
+              "id": "lap",
+              "name": "Indoor pool",
+              "revised": "2026-12-08",
+              "days": {
+                "Monday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "8:45am"
+                  },
+                  {
+                    "name": "Aqua Aerobics",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:15am",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "2:00pm",
+                    "end": "6:30pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:30pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Tuesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "11:00am"
+                  },
+                  {
+                    "name": "Swim Lessons 3 Lap Lanes Available",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "12:00pm",
+                    "end": "4:15pm"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "4:15pm",
+                    "end": "5:45pm",
+                    "note": "Pool closed for lessons.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim 3 Lap Lanes Available",
+                    "start": "5:45pm",
+                    "end": "6:30pm"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "6:30pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Wednesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "8:45am"
+                  },
+                  {
+                    "name": "Aqua Aerobics",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:15am",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "2:00pm",
+                    "end": "6:30pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:30pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Thursday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "11:00am"
+                  },
+                  {
+                    "name": "Swim Lessons 3 Lap Lanes Available",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "12:00pm",
+                    "end": "4:15pm"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "4:15pm",
+                    "end": "5:45pm",
+                    "note": "Pool closed for lessons.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim 3 Lap Lanes Available",
+                    "start": "5:45pm",
+                    "end": "6:30pm"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "6:30pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Friday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "2:00pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Saturday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "8:00am",
+                    "end": "11:30am"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "11:30am",
+                    "end": "3:30pm"
+                  }
+                ],
+                "Sunday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "8:00am",
+                    "end": "11:30am"
+                  },
+                  {
+                    "name": "Open Swim 3 Lap Lanes Available",
+                    "start": "11:30am",
+                    "end": "3:30pm"
+                  }
+                ]
+              }
+            }
+          ],
+          "poster_fingerprint": "9c61adb82c9608b4"
         }
       ]
     },
@@ -6385,15 +6558,208 @@
           ]
         }
       ]
-    }
-  ],
-  "watching": [
+    },
     {
       "gym": "Glenarm",
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Glenarm-Recreation-Center",
+      "seasons": [
+        {
+          "label": "Fall 2026 INDOOR POOL SCHEDULE",
+          "valid_from": "2026-09-29",
+          "revised": "2026-09-29",
+          "dates_printed": false,
+          "pools": [
+            {
+              "id": "lap",
+              "name": "Indoor pool",
+              "revised": "2026-09-29",
+              "days": {
+                "Monday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "10:00am"
+                  },
+                  {
+                    "name": "Adult Swim Lessons",
+                    "start": "10:00am",
+                    "end": "11:00am",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Adult Swim",
+                    "start": "11:00am",
+                    "end": "12:00pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:00pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "5:00pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Tuesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "10:00am"
+                  },
+                  {
+                    "name": "Aqua Aerobics",
+                    "start": "10:00am",
+                    "end": "11:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:00pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "5:00pm"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "5:00pm",
+                    "end": "7:00pm",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  }
+                ],
+                "Wednesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "10:00am"
+                  },
+                  {
+                    "name": "Adult Swim Lessons",
+                    "start": "10:00am",
+                    "end": "11:00am",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Adult Swim",
+                    "start": "11:00am",
+                    "end": "12:00pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:00pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "5:00pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Thursday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "10:00am"
+                  },
+                  {
+                    "name": "Aqua Aerobics",
+                    "start": "10:00am",
+                    "end": "11:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:00pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "5:00pm"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "5:00pm",
+                    "end": "7:00pm",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  }
+                ],
+                "Friday": [
+                  {
+                    "name": "Adult Swim",
+                    "start": "10:00am",
+                    "end": "12:00pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:00pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "5:30pm"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "5:30pm",
+                    "end": "6:30pm"
+                  }
+                ],
+                "Saturday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "11:30am"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "11:30am",
+                    "end": "1:30pm"
+                  }
+                ]
+              }
+            }
+          ],
+          "poster_fingerprint": "0dbb95cecadee97a"
+        }
+      ],
       "schedule_id": "DAG98fUtZns",
       "canva_token": "BD6njOVgpRk4EbJ8LEQ8nQ",
-      "reason": "Pool closed for maintenance. Checked every day until a schedule canvas is posted."
+      "poster_fingerprint": "0dbb95cecadee97a"
     }
-  ]
+  ],
+  "watching": []
 }

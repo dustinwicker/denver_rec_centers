@@ -592,10 +592,17 @@ def _through(season):
 
 
 def merge_seasons(existing, incoming):
-    """Keep hours that end before the new poster starts, and add the new poster."""
+    """Keep hours that end before the new poster starts, and add the new poster.
+
+    A poster edited in place keeps the same dates. Replace that season so the
+    calendar does not store a second copy of the same window.
+    """
+    incoming_key = (incoming.get("valid_from"), incoming.get("valid_through"))
     incoming_through = _through(incoming)
     kept = []
     for old in existing:
+        if (old.get("valid_from"), old.get("valid_through")) == incoming_key:
+            continue
         old_through = _through(old)
         if old_through < incoming["valid_from"] or old["valid_from"] > incoming_through:
             kept.append(old)
