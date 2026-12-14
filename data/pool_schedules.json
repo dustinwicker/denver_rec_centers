@@ -5524,7 +5524,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Swansea-Recreation-Center",
       "schedule_id": "DAHEyWDzAe0",
       "canva_token": "hKQhuypYoy_6DRp2UCxJyw",
-      "poster_fingerprint": "1adcc982422b920f",
+      "poster_fingerprint": "6e682107cd06aad1",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -5644,8 +5644,8 @@
         {
           "label": "Schedule subject to change.",
           "valid_from": "2026-11-12",
-          "valid_through": "2026-12-12",
           "revised": "2026-11-10",
+          "dates_printed": true,
           "pools": [
             {
               "id": "lap",
@@ -5792,7 +5792,9 @@
                 ]
               }
             }
-          ]
+          ],
+          "valid_through": "2026-12-12",
+          "poster_fingerprint": "6e682107cd06aad1"
         }
       ]
     },
