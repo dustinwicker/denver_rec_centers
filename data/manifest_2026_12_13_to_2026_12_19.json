@@ -2,14 +2,14 @@
   "week_start": "2026-12-13",
   "week_end": "2026-12-19",
   "display_range": "December 13 - December 19, 2026",
-  "last_scraped": "2026-12-14T04:13:14.684691Z",
+  "last_scraped": "2026-12-15T10:39:51.924505Z",
   "source": "activenet",
   "days": [
     {
       "date": "2026-12-13",
       "day_name": "Sunday",
       "display_date": "Sunday, December 13, 2026",
-      "event_count": 4,
+      "event_count": 0,
       "file": "denver_2026_12_13.json"
     },
     {
