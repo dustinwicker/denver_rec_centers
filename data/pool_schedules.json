@@ -1055,7 +1055,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Athmar-Recreation-Center",
       "schedule_id": "DAG98OnloSo",
       "canva_token": "FDXnc8She1gG0TcCCaxiKA",
-      "poster_fingerprint": "90dad4e9ed212ab0",
+      "poster_fingerprint": "a92fc68e125b8e55",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -1561,11 +1561,11 @@
         {
           "label": "Closed",
           "valid_from": "2026-11-25",
-          "valid_through": "2027-01-03",
-          "revised": "2026-11-24",
+          "valid_through": "2027-01-10",
+          "revised": "2026-12-16",
           "closed": true,
           "pools": [],
-          "poster_fingerprint": "90dad4e9ed212ab0"
+          "poster_fingerprint": "a92fc68e125b8e55"
         }
       ],
       "awaiting_schedule": true
