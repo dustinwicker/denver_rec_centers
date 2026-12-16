@@ -19,36 +19,6 @@
       "description": "Youth will learn the basic rules of Billiards while learning proper technique."
     },
     {
-      "start_time": "12:00pm",
-      "end_time": "12:45pm",
-      "class_name": "Cardio Kickboxing",
-      "studio": "Fitness Studio",
-      "instructor": "",
-      "location": "Carla Madison",
-      "category": "FIT",
-      "cancelled": false,
-      "requires_signup": false,
-      "class_full": false,
-      "join_waitlist": false,
-      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-cardio-kickboxing-carla-madison/103172",
-      "description": "This high-intensity, boxing-inspired workout combines boxing combos, plyometrics, agility drills, core work, and strength training for a fun, full body, cardio heavy workout."
-    },
-    {
-      "start_time": "6:15am",
-      "end_time": "7:00am",
-      "class_name": "HIIT Cycle",
-      "studio": "Spin Studio",
-      "instructor": "",
-      "location": "Carla Madison",
-      "category": "FIT",
-      "cancelled": false,
-      "requires_signup": false,
-      "class_full": false,
-      "join_waitlist": false,
-      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-hiit-cycle-carla-madison/103192",
-      "description": "This 45-minute high intensity interval training (HIIT) cycle workout combines climbs, sprints, jumps, and high-to-max-effort intervals alternating with short rest periods to achieve maximum performance in a minimal time. Get ready to reach your physical peaks and feel the burn. Let\u2019s Ride! All levels welcome."
-    },
-    {
       "start_time": "5:45pm",
       "end_time": "6:30pm",
       "class_name": "Indoor Cycling",

@@ -2,7 +2,7 @@
   "week_start": "2026-12-20",
   "week_end": "2026-12-26",
   "display_range": "December 20 - December 26, 2026",
-  "last_scraped": "2026-12-15T10:39:51.930404Z",
+  "last_scraped": "2026-12-16T21:35:18.953420Z",
   "source": "activenet",
   "days": [
     {
@@ -16,7 +16,7 @@
       "date": "2026-12-21",
       "day_name": "Monday",
       "display_date": "Monday, December 21, 2026",
-      "event_count": 43,
+      "event_count": 42,
       "file": "denver_2026_12_21.json"
     },
     {

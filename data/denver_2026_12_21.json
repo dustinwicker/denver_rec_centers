@@ -19,21 +19,6 @@
       "description": "Youth will learn the basic rules of Billiards while learning proper technique."
     },
     {
-      "start_time": "12:00pm",
-      "end_time": "12:45pm",
-      "class_name": "Cardio Kickboxing",
-      "studio": "Fitness Studio",
-      "instructor": "",
-      "location": "Carla Madison",
-      "category": "FIT",
-      "cancelled": false,
-      "requires_signup": false,
-      "class_full": false,
-      "join_waitlist": false,
-      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/fit-cardio-kickboxing-carla-madison/103172",
-      "description": "This high-intensity, boxing-inspired workout combines boxing combos, plyometrics, agility drills, core work, and strength training for a fun, full body, cardio heavy workout."
-    },
-    {
       "start_time": "6:15am",
       "end_time": "7:00am",
       "class_name": "HIIT Cycle",
