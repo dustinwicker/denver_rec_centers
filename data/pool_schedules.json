@@ -5044,7 +5044,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Scheitler-Recreation-Center",
       "schedule_id": "DAG984ma1dQ",
       "canva_token": "EtJ29pjfjqhmCj3WvF0Oww",
-      "poster_fingerprint": "b84736924f9e6928",
+      "poster_fingerprint": "e9acf560eb022f28",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -5286,8 +5286,8 @@
         {
           "label": "2026 INDOOR POOL SCHEDULE 11/12-12/31",
           "valid_from": "2026-11-12",
-          "valid_through": "2026-12-31",
           "revised": "2026-11-12",
+          "dates_printed": true,
           "pools": [
             {
               "id": "lap",
@@ -5515,7 +5515,9 @@
                 ]
               }
             }
-          ]
+          ],
+          "valid_through": "2026-12-31",
+          "poster_fingerprint": "e9acf560eb022f28"
         }
       ]
     },
