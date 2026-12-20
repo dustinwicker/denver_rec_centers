@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T18:00:15.934199Z",
+  "generated": "2026-12-20T17:38:54.988002Z",
   "weeks": [
     {
       "file": "manifest_2025_11_30_to_2025_12_06.json",
@@ -1474,6 +1474,6 @@
       "event_count": 0
     }
   ],
-  "current_week": "manifest_2026_12_13_to_2026_12_19.json",
+  "current_week": "manifest_2026_12_20_to_2026_12_26.json",
   "source": "activenet"
 }
