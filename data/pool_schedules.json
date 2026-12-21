@@ -2014,7 +2014,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Green-Valley-Ranch-Recreation-Center",
       "schedule_id": "DAG93DKRMhg",
       "canva_token": "PZcT1SjfljEY2aKyYc0YaA",
-      "poster_fingerprint": "556f9f3e8a6bf306",
+      "poster_fingerprint": "d0c4994a3850b6fd",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -2443,13 +2443,13 @@
         {
           "label": "Nov 16 - Jan 2, 2027 LAP POOL SCHEDULE",
           "valid_from": "2026-11-16",
-          "valid_through": "2027-01-02",
-          "revised": "2026-08-17",
+          "revised": "2026-12-03",
+          "dates_printed": true,
           "pools": [
             {
               "id": "lap",
               "name": "Lap pool",
-              "revised": "2026-08-17",
+              "revised": "2026-12-03",
               "days": {
                 "Monday": [
                   {
@@ -2612,13 +2612,14 @@
             {
               "id": "leisure",
               "name": "Leisure pool",
-              "revised": "2026-02-23",
+              "revised": "2026-12-03",
               "days": {
                 "Monday": [
                   {
-                    "name": "Quiet Swim",
+                    "name": "Open Swim",
                     "start": "6:00am",
-                    "end": "1:00pm"
+                    "end": "1:00pm",
+                    "note": "Slide subject to availability."
                   },
                   {
                     "name": "Open Swim",
@@ -2663,9 +2664,10 @@
                 ],
                 "Wednesday": [
                   {
-                    "name": "Quiet Swim",
+                    "name": "Open Swim",
                     "start": "6:00am",
-                    "end": "1:00pm"
+                    "end": "1:00pm",
+                    "note": "Slide subject to availability."
                   },
                   {
                     "name": "Open Swim",
@@ -2713,6 +2715,17 @@
                   {
                     "name": "Quiet Swim",
                     "start": "6:00am",
+                    "end": "10:15am"
+                  },
+                  {
+                    "name": "Water Walking",
+                    "start": "10:15am",
+                    "end": "11:15am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "11:15am",
                     "end": "1:00pm"
                   },
                   {
@@ -2737,7 +2750,9 @@
                 ]
               }
             }
-          ]
+          ],
+          "valid_through": "2027-01-02",
+          "poster_fingerprint": "d0c4994a3850b6fd"
         }
       ]
     },
@@ -3055,7 +3070,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Martin-Luther-King-Jr.-Recreation-Center",
       "schedule_id": "DAG98Up0gDQ",
       "canva_token": "DyNhjFy0C55yDy2I0WKmyA",
-      "poster_fingerprint": "73c3203d5782cb16",
+      "poster_fingerprint": "e0d843d00e086c33",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -3295,8 +3310,8 @@
         {
           "label": "WINTER 2026 INDOOR POOL SCHEDULE (NOV 15-JAN 3 )",
           "valid_from": "2026-11-15",
-          "valid_through": "2027-01-03",
           "revised": "2026-10-27",
+          "dates_printed": true,
           "pools": [
             {
               "id": "lap",
@@ -3524,7 +3539,9 @@
                 ]
               }
             }
-          ]
+          ],
+          "valid_through": "2027-01-03",
+          "poster_fingerprint": "e0d843d00e086c33"
         }
       ],
       "closures": [
@@ -6005,7 +6022,7 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Washington-Park-Recreation-Center",
       "schedule_id": "DAG989jxCeU",
       "canva_token": "27CZMrFIc-L09fRJiKsdwg",
-      "poster_fingerprint": "c289af31f34e9087",
+      "poster_fingerprint": "5c197efcb4616bfa",
       "seasons": [
         {
           "label": "Fall 2026",
@@ -6321,8 +6338,8 @@
         {
           "label": "Schedule subject to change.",
           "valid_from": "2026-11-15",
-          "valid_through": "2027-01-02",
           "revised": "2026-09-12",
+          "dates_printed": true,
           "pools": [
             {
               "id": "lap",
@@ -6559,7 +6576,9 @@
                 ]
               }
             }
-          ]
+          ],
+          "valid_through": "2027-01-02",
+          "poster_fingerprint": "5c197efcb4616bfa"
         }
       ]
     },
