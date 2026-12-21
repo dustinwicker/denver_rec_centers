@@ -1,0 +1,37 @@
+{
+  "day_name": "Sunday",
+  "date": "2027-01-10",
+  "display_date": "Sunday, January 10, 2027",
+  "events": [
+    {
+      "start_time": "10:00am",
+      "end_time": "1:00pm",
+      "class_name": "Winter Climbing",
+      "studio": "Climbing Wall",
+      "instructor": "",
+      "location": "Carla Madison",
+      "category": "AS",
+      "cancelled": false,
+      "requires_signup": false,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/as-winter-climbing/100847",
+      "description": "This winter the climbing wall is open on select weekends. Equipment provided."
+    },
+    {
+      "start_time": "10:00am",
+      "end_time": "12:00pm",
+      "class_name": "Pottery",
+      "studio": "Pottery Studio",
+      "instructor": "",
+      "location": "Montclair",
+      "category": "ARTS",
+      "cancelled": false,
+      "requires_signup": true,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/arts-pottery-montclair/110199",
+      "description": "All levels: Participants will experience building with clay. They will learn slab, coil, pinch, wheel and about glaze and application techniques. Bring supplies from the online activity listing to the first class."
+    }
+  ]
+}
