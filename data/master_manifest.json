@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T18:24:00.718286Z",
+  "generated": "2026-12-28T23:14:26.045796Z",
   "weeks": [
     {
       "file": "manifest_2025_11_30_to_2025_12_06.json",
@@ -1463,7 +1463,7 @@
       "week_end": "2027-01-02",
       "display_range": "December 27 - January 2, 2027",
       "day_count": 7,
-      "event_count": 156
+      "event_count": 152
     },
     {
       "file": "manifest_2027_01_03_to_2027_01_09.json",
@@ -1479,7 +1479,15 @@
       "week_end": "2027-01-16",
       "display_range": "January 10 - January 16, 2027",
       "day_count": 7,
-      "event_count": 2
+      "event_count": 807
+    },
+    {
+      "file": "manifest_2027_01_17_to_2027_01_23.json",
+      "week_start": "2027-01-17",
+      "week_end": "2027-01-23",
+      "display_range": "January 17 - January 23, 2027",
+      "day_count": 7,
+      "event_count": 1
     }
   ],
   "current_week": "manifest_2026_12_27_to_2027_01_02.json",

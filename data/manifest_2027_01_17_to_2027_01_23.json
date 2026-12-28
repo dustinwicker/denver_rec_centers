@@ -1,0 +1,58 @@
+{
+  "week_start": "2027-01-17",
+  "week_end": "2027-01-23",
+  "display_range": "January 17 - January 23, 2027",
+  "last_scraped": "2026-12-28T23:14:26.045395Z",
+  "source": "activenet",
+  "days": [
+    {
+      "date": "2027-01-17",
+      "day_name": "Sunday",
+      "display_date": "Sunday, January 17, 2027",
+      "event_count": 1,
+      "file": "denver_2027_01_17.json"
+    },
+    {
+      "date": "2027-01-18",
+      "day_name": "Monday",
+      "display_date": "Monday, January 18, 2027",
+      "event_count": 0,
+      "file": "denver_2027_01_18.json"
+    },
+    {
+      "date": "2027-01-19",
+      "day_name": "Tuesday",
+      "display_date": "Tuesday, January 19, 2027",
+      "event_count": 0,
+      "file": "denver_2027_01_19.json"
+    },
+    {
+      "date": "2027-01-20",
+      "day_name": "Wednesday",
+      "display_date": "Wednesday, January 20, 2027",
+      "event_count": 0,
+      "file": "denver_2027_01_20.json"
+    },
+    {
+      "date": "2027-01-21",
+      "day_name": "Thursday",
+      "display_date": "Thursday, January 21, 2027",
+      "event_count": 0,
+      "file": "denver_2027_01_21.json"
+    },
+    {
+      "date": "2027-01-22",
+      "day_name": "Friday",
+      "display_date": "Friday, January 22, 2027",
+      "event_count": 0,
+      "file": "denver_2027_01_22.json"
+    },
+    {
+      "date": "2027-01-23",
+      "day_name": "Saturday",
+      "display_date": "Saturday, January 23, 2027",
+      "event_count": 0,
+      "file": "denver_2027_01_23.json"
+    }
+  ]
+}
