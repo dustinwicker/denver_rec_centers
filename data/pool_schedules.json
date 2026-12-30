@@ -2952,12 +2952,13 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/La-Familia-Recreation-Center",
       "schedule_id": "DAG98ZT2njY",
       "canva_token": "vj4leyPKLh0SikHd2mWpWw",
-      "poster_fingerprint": "e09a034972c351f4",
+      "poster_fingerprint": "f78262a034c011bc",
       "seasons": [
         {
-          "label": "Fall 2026 INDOOR POOL SCHEDULE",
+          "label": "WINTER 2026/27 INDOOR POOL SCHEDULE",
           "valid_from": "2026-08-03",
           "revised": "2026-08-03",
+          "dates_printed": false,
           "pools": [
             {
               "id": "lap",
@@ -2973,6 +2974,17 @@
                   {
                     "name": "Open/Lap Swim",
                     "start": "1:00pm",
+                    "end": "3:30pm"
+                  },
+                  {
+                    "name": "Swim lessons*",
+                    "start": "4:00pm",
+                    "end": "5:00pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open/Lap Swim",
+                    "start": "5:00pm",
                     "end": "7:30pm"
                   }
                 ],
@@ -2989,9 +3001,21 @@
                     "kind": "program"
                   },
                   {
+                    "name": "Swim lessons*",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "kind": "program"
+                  },
+                  {
                     "name": "Open/Lap Swim",
                     "start": "12:00pm",
                     "end": "3:30pm"
+                  },
+                  {
+                    "name": "Swim lessons*",
+                    "start": "4:00pm",
+                    "end": "5:00pm",
+                    "kind": "program"
                   },
                   {
                     "name": "Open/Lap Swim",
@@ -3008,6 +3032,17 @@
                   {
                     "name": "Open/Lap Swim",
                     "start": "1:00pm",
+                    "end": "3:30pm"
+                  },
+                  {
+                    "name": "Swim lessons*",
+                    "start": "4:00pm",
+                    "end": "5:00pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open/Lap Swim",
+                    "start": "5:00pm",
                     "end": "7:30pm"
                   }
                 ],
@@ -3024,9 +3059,21 @@
                     "kind": "program"
                   },
                   {
+                    "name": "Swim lessons*",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "kind": "program"
+                  },
+                  {
                     "name": "Open/Lap Swim",
                     "start": "12:00pm",
                     "end": "3:30pm"
+                  },
+                  {
+                    "name": "Swim lessons*",
+                    "start": "4:00pm",
+                    "end": "5:00pm",
+                    "kind": "program"
                   },
                   {
                     "name": "Open/Lap Swim",
@@ -3061,7 +3108,7 @@
               }
             }
           ],
-          "dates_printed": false
+          "poster_fingerprint": "f78262a034c011bc"
         }
       ]
     },
@@ -6022,8 +6069,328 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Washington-Park-Recreation-Center",
       "schedule_id": "DAG989jxCeU",
       "canva_token": "27CZMrFIc-L09fRJiKsdwg",
-      "poster_fingerprint": "5c197efcb4616bfa",
+      "poster_fingerprint": "e22aa195116244c5",
       "seasons": [
+        {
+          "label": "Schedule subject to change.",
+          "valid_from": "2026-01-03",
+          "revised": "2026-12-30",
+          "dates_printed": true,
+          "pools": [
+            {
+              "id": "lap",
+              "name": "Indoor pool",
+              "revised": "2026-12-30",
+              "days": {
+                "Monday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "7:30am"
+                  },
+                  {
+                    "name": "Adult Lessons Lap Swim",
+                    "start": "7:30am",
+                    "end": "8:45am",
+                    "note": "4 Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Aqua Tone",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "note": "No Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "10:00am",
+                    "end": "12:00pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:15pm",
+                    "end": "2:15pm"
+                  },
+                  {
+                    "name": "Open Swim Lap Swim",
+                    "start": "2:30pm",
+                    "end": "4:00pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "4:00pm",
+                    "end": "5:15pm",
+                    "note": "No Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim Lap Swim",
+                    "start": "5:15pm",
+                    "end": "6:15pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:30pm",
+                    "end": "8:30pm"
+                  }
+                ],
+                "Tuesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "8:45am"
+                  },
+                  {
+                    "name": "Water Walking",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "note": "No Instructor",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Swim Lessons Quiet Swim",
+                    "start": "10:00am",
+                    "end": "10:00am",
+                    "note": "2 Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:15pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "6:15pm",
+                    "note": "No Lanes"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "4:00pm",
+                    "end": "5:15pm",
+                    "note": "No Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "5:15pm",
+                    "end": "6:15pm",
+                    "note": "No Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:15pm",
+                    "end": "8:30pm"
+                  }
+                ],
+                "Wednesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "7:30am"
+                  },
+                  {
+                    "name": "Adult Lessons Lap Swim",
+                    "start": "7:30am",
+                    "end": "8:45am",
+                    "note": "4 Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Aqua Tone",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "10:00am",
+                    "end": "12:00pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:15pm",
+                    "end": "2:15pm"
+                  },
+                  {
+                    "name": "Open Swim Lap Swim",
+                    "start": "2:30pm",
+                    "end": "4:00pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "4:00pm",
+                    "end": "5:15pm",
+                    "note": "No Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Aqua Aerobics",
+                    "start": "5:15pm",
+                    "end": "6:15pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:30pm",
+                    "end": "8:30pm"
+                  }
+                ],
+                "Thursday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "8:45am"
+                  },
+                  {
+                    "name": "Water Walking",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "note": "No Instructor",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Swim Lessons Quiet Swim",
+                    "start": "10:00am",
+                    "end": "10:00am",
+                    "note": "2 Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "11:00am",
+                    "end": "12:00pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:15pm",
+                    "end": "2:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "6:15pm",
+                    "note": "No Lanes"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "4:00pm",
+                    "end": "5:15pm",
+                    "note": "No Lanes",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "5:15pm",
+                    "end": "6:15pm",
+                    "note": "No Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:15pm",
+                    "end": "8:30pm"
+                  }
+                ],
+                "Friday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "6:00am",
+                    "end": "8:45am"
+                  },
+                  {
+                    "name": "Aqua Tone",
+                    "start": "9:00am",
+                    "end": "10:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Ai Chi",
+                    "start": "10:00am",
+                    "end": "11:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "11:00am",
+                    "end": "11:45am",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:00pm",
+                    "end": "2:45pm"
+                  },
+                  {
+                    "name": "Open Swim Lap Swim",
+                    "start": "3:00pm",
+                    "end": "7:30pm",
+                    "note": "2 Lanes"
+                  }
+                ],
+                "Saturday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "8:00am",
+                    "end": "9:45am"
+                  },
+                  {
+                    "name": "Aqua Aerobics",
+                    "start": "10:00am",
+                    "end": "11:00am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Quiet Swim",
+                    "start": "11:00am",
+                    "end": "12:30pm",
+                    "note": "2 Lanes"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "12:30pm",
+                    "end": "3:30pm",
+                    "note": "No Lanes"
+                  }
+                ],
+                "Sunday": [
+                  {
+                    "name": "Deep Water Aerobics",
+                    "start": "11:15am",
+                    "end": "12:15pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "12:30pm",
+                    "end": "1:45pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "2:00pm",
+                    "end": "3:30pm",
+                    "note": "No Lanes"
+                  }
+                ]
+              }
+            }
+          ],
+          "valid_through": "2026-03-06",
+          "poster_fingerprint": "e22aa195116244c5"
+        },
         {
           "label": "Fall 2026",
           "valid_from": "2026-09-13",
