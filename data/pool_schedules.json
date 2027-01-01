@@ -5590,8 +5590,179 @@
       "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Recreation-Centers-Pools-Activities/Recreation-Centers/Swansea-Recreation-Center",
       "schedule_id": "DAHEyWDzAe0",
       "canva_token": "hKQhuypYoy_6DRp2UCxJyw",
-      "poster_fingerprint": "6e682107cd06aad1",
+      "poster_fingerprint": "ce0e790feb552f06",
       "seasons": [
+        {
+          "label": "Schedule subject to change.",
+          "valid_from": "2026-01-02",
+          "revised": "2026-12-31",
+          "dates_printed": true,
+          "pools": [
+            {
+              "id": "lap",
+              "name": "Indoor pool",
+              "revised": "2026-12-31",
+              "days": {
+                "Monday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "1:00pm"
+                  },
+                  {
+                    "name": "Open Swim/Lap Swim",
+                    "start": "1:00pm",
+                    "end": "4:45pm"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "5:00pm",
+                    "end": "6:40pm",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "6:40pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Tuesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "10:30am"
+                  },
+                  {
+                    "name": "Lap Swim/*swim Lessons",
+                    "start": "10:30am",
+                    "end": "11:35am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim/Lap Swim",
+                    "start": "11:35am",
+                    "end": "5:15pm"
+                  },
+                  {
+                    "name": "Open Swim/*swim Lessons",
+                    "start": "5:30pm",
+                    "end": "6:15pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Aqua Areobics",
+                    "start": "6:30pm",
+                    "end": "7:30pm",
+                    "kind": "program"
+                  }
+                ],
+                "Wednesday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "10:30am"
+                  },
+                  {
+                    "name": "Lap Swim/Vive Swim Lessons",
+                    "start": "10:30am",
+                    "end": "11:30am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "11:30am",
+                    "end": "1:00pm"
+                  },
+                  {
+                    "name": "Open Swim/Lap Swim",
+                    "start": "1:00pm",
+                    "end": "4:45pm"
+                  },
+                  {
+                    "name": "Swim Lessons",
+                    "start": "5:00pm",
+                    "end": "6:40pm",
+                    "note": "Registration required.",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "6:40pm",
+                    "end": "7:30pm"
+                  }
+                ],
+                "Thursday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "10:30am"
+                  },
+                  {
+                    "name": "Lap Swim/*swim Lessons",
+                    "start": "10:30am",
+                    "end": "11:35am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Open Swim/Lap Swim",
+                    "start": "11:35am",
+                    "end": "5:30pm"
+                  },
+                  {
+                    "name": "Open Swim/*swim Lessons",
+                    "start": "5:30pm",
+                    "end": "6:15pm",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Aqua Areobics",
+                    "start": "6:30pm",
+                    "end": "7:30pm",
+                    "kind": "program"
+                  }
+                ],
+                "Friday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "10:30am"
+                  },
+                  {
+                    "name": "Lap Swim/Vive Swim Lessons",
+                    "start": "10:30am",
+                    "end": "11:30am",
+                    "kind": "program"
+                  },
+                  {
+                    "name": "Lap Swim",
+                    "start": "11:30am",
+                    "end": "1:00pm"
+                  },
+                  {
+                    "name": "Open Swim/Lap Swim",
+                    "start": "1:00pm",
+                    "end": "6:30pm"
+                  }
+                ],
+                "Saturday": [
+                  {
+                    "name": "Lap Swim",
+                    "start": "10:00am",
+                    "end": "12:00pm"
+                  },
+                  {
+                    "name": "Open Swim",
+                    "start": "10:00am",
+                    "end": "1:30pm"
+                  }
+                ]
+              }
+            }
+          ],
+          "valid_through": "2026-03-14",
+          "poster_fingerprint": "ce0e790feb552f06"
+        },
         {
           "label": "Fall 2026",
           "valid_from": "2026-08-09",
