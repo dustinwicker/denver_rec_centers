@@ -1519,21 +1519,6 @@
       "description": "This class teaches stroke development. Students will learn: Headfirst entry from the side in compact and stride positions; swim under water; feet first surface dive - submerge completely; survival swimming; front crawl and backstroke open turns; tread water using two different kicks; front/back crawl will be improved upon, elementary backstroke, breaststroke, will be introduced. **Class will not be held on the Martin Luther King, Jr. holiday. The class price has been pro-rated to reflect this missing class.**"
     },
     {
-      "start_time": "4:30pm",
-      "end_time": "5:00pm",
-      "class_name": "Parent-Child Swim Lessons",
-      "studio": "Pool (Indoor Lap & Play Area)",
-      "instructor": "",
-      "location": "Montclair",
-      "category": "AQ",
-      "cancelled": false,
-      "requires_signup": true,
-      "class_full": false,
-      "join_waitlist": false,
-      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-parent-child-swim-lessons-montclair/110722",
-      "description": "For children 6 months to 3 years old. This class is designed to teach children and their parents how to be safe in and around the water. The class will introduce water skills that are important to this age-group. Submersions, back floating, rolling over, and swimming underwater are introduced at this level. An adult must accompany the child in the water: swim diapers are required. **Class will not be held on the Martin Luther King, Jr. holiday. The class price has been pro-rated to reflect this missing class.**"
-    },
-    {
       "start_time": "10:30am",
       "end_time": "11:00am",
       "class_name": "Parent-Child Swim Lessons",
@@ -1546,6 +1531,21 @@
       "class_full": false,
       "join_waitlist": false,
       "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-parent-child-swim-lessons-montclair/102469",
+      "description": "For children 6 months to 3 years old. This class is designed to teach children and their parents how to be safe in and around the water. The class will introduce water skills that are important to this age-group. Submersions, back floating, rolling over, and swimming underwater are introduced at this level. An adult must accompany the child in the water: swim diapers are required. **Class will not be held on the Martin Luther King, Jr. holiday. The class price has been pro-rated to reflect this missing class.**"
+    },
+    {
+      "start_time": "4:30pm",
+      "end_time": "5:00pm",
+      "class_name": "Parent-Child Swim Lessons",
+      "studio": "Pool (Indoor Lap & Play Area)",
+      "instructor": "",
+      "location": "Montclair",
+      "category": "AQ",
+      "cancelled": false,
+      "requires_signup": true,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-parent-child-swim-lessons-montclair/110722",
       "description": "For children 6 months to 3 years old. This class is designed to teach children and their parents how to be safe in and around the water. The class will introduce water skills that are important to this age-group. Submersions, back floating, rolling over, and swimming underwater are introduced at this level. An adult must accompany the child in the water: swim diapers are required. **Class will not be held on the Martin Luther King, Jr. holiday. The class price has been pro-rated to reflect this missing class.**"
     },
     {

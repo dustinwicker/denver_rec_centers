@@ -1609,21 +1609,6 @@
       "description": "This class is an introduction to fundamental swimming skills and water safety. Students will learn: how to enter and exit water using ladder, steps, side or ramps; bobbing and rotary breathing; to open eyes under water and retrieve submerged objects independently; front and back glides and back float and recover to vertical; roll from front to back and back to front, tread water using arm and hand actions; alternating and simultaneous arm and leg actions on front/back; combined arm/leg actions on front/back and staying safe around aquatic environments. The goal is for students to have rudimentary stroke on the front a back, swimming without the aid from an instructor or lifejacket."
     },
     {
-      "start_time": "4:30pm",
-      "end_time": "5:00pm",
-      "class_name": "5-17 Swim Lessons Level 2",
-      "studio": "Pool (Indoor Lap 1)",
-      "instructor": "",
-      "location": "Montclair",
-      "category": "AQ",
-      "cancelled": false,
-      "requires_signup": true,
-      "class_full": false,
-      "join_waitlist": false,
-      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-5-17-swim-lessons-level-2-montclair/110728",
-      "description": "This class teaches stroke development. Students will learn: how to enter by jumping from the side, fully submerge, recover to surface and side; headfirst entry from the side in sitting and kneeling positions; bobbing while moving toward safety; while vertical, rotate one full turn; rotary breathing; change from vertical to horizontal position on front and back; tread water with modified scissor, breaststroke and rotary kick; push off in a streamlined position then begin flutter and dolphin kicks on front and front crawl and back crawl stroke; whip kick."
-    },
-    {
       "start_time": "5:40pm",
       "end_time": "6:10pm",
       "class_name": "5-17 Swim Lessons Level 2",
@@ -1639,9 +1624,9 @@
       "description": "This class teaches stroke development. Students will learn: how to enter by jumping from the side, fully submerge, recover to surface and side; headfirst entry from the side in sitting and kneeling positions; bobbing while moving toward safety; while vertical, rotate one full turn; rotary breathing; change from vertical to horizontal position on front and back; tread water with modified scissor, breaststroke and rotary kick; push off in a streamlined position then begin flutter and dolphin kicks on front and front crawl and back crawl stroke; whip kick."
     },
     {
-      "start_time": "5:40pm",
-      "end_time": "6:10pm",
-      "class_name": "5-17 Swim Lessons Level 3",
+      "start_time": "4:30pm",
+      "end_time": "5:00pm",
+      "class_name": "5-17 Swim Lessons Level 2",
       "studio": "Pool (Indoor Lap 1)",
       "instructor": "",
       "location": "Montclair",
@@ -1650,8 +1635,8 @@
       "requires_signup": true,
       "class_full": false,
       "join_waitlist": false,
-      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-5-17-swim-lessons-level-3-montclair/111016",
-      "description": "This class teaches stroke development. Students will learn: Headfirst entry from the side in compact and stride positions; swim under water; feet first surface dive - submerge completely; survival swimming; front crawl and backstroke open turns; tread water using two different kicks; front/back crawl will be improved upon, elementary backstroke, breaststroke, will be introduced."
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-5-17-swim-lessons-level-2-montclair/110728",
+      "description": "This class teaches stroke development. Students will learn: how to enter by jumping from the side, fully submerge, recover to surface and side; headfirst entry from the side in sitting and kneeling positions; bobbing while moving toward safety; while vertical, rotate one full turn; rotary breathing; change from vertical to horizontal position on front and back; tread water with modified scissor, breaststroke and rotary kick; push off in a streamlined position then begin flutter and dolphin kicks on front and front crawl and back crawl stroke; whip kick."
     },
     {
       "start_time": "4:30pm",
@@ -1666,6 +1651,21 @@
       "class_full": false,
       "join_waitlist": false,
       "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-5-17-swim-lessons-level-3-montclair/102349",
+      "description": "This class teaches stroke development. Students will learn: Headfirst entry from the side in compact and stride positions; swim under water; feet first surface dive - submerge completely; survival swimming; front crawl and backstroke open turns; tread water using two different kicks; front/back crawl will be improved upon, elementary backstroke, breaststroke, will be introduced."
+    },
+    {
+      "start_time": "5:40pm",
+      "end_time": "6:10pm",
+      "class_name": "5-17 Swim Lessons Level 3",
+      "studio": "Pool (Indoor Lap 1)",
+      "instructor": "",
+      "location": "Montclair",
+      "category": "AQ",
+      "cancelled": false,
+      "requires_signup": true,
+      "class_full": false,
+      "join_waitlist": false,
+      "detail_url": "https://apm.activecommunities.com/denver/Activity_Search/aq-5-17-swim-lessons-level-3-montclair/111016",
       "description": "This class teaches stroke development. Students will learn: Headfirst entry from the side in compact and stride positions; swim under water; feet first surface dive - submerge completely; survival swimming; front crawl and backstroke open turns; tread water using two different kicks; front/back crawl will be improved upon, elementary backstroke, breaststroke, will be introduced."
     },
     {
